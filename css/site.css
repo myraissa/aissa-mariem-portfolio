@@ -557,7 +557,7 @@ a:hover {
 .pv-arrow { stroke: var(--border); transition: stroke 0.35s; }
 .pv-arrow.on { stroke: var(--accent); }
 .pv-step rect { fill: none; stroke: var(--border); stroke-width: 1; transition: fill 0.3s, stroke 0.3s; }
-.pv-step text { fill: var(--muted); font-size: 8px; transition: fill 0.3s; }
+.pv-step text { fill: var(--muted); font-size: 7.2px; transition: fill 0.3s; }
 .pv-step.on rect { fill: var(--accent-soft); stroke: var(--accent); }
 .pv-step.on text { fill: var(--accent); }
 
@@ -609,8 +609,8 @@ a:hover {
 
 .showcase-tab-label {
     max-width: 100%;
-    overflow-wrap: anywhere;
-    hyphens: auto;
+    overflow-wrap: normal;
+    hyphens: none;
 }
 
 .showcase-tab:hover {

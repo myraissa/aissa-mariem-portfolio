@@ -128,7 +128,7 @@
 
             const tab = el('button', { type: 'button', role: 'tab', class: 'showcase-tab', id: `tab-${i}`, 'aria-controls': id, 'aria-selected': String(i === START), tabindex: i === START ? '0' : '-1' }, [
                 el('span', { class: 'mono', text: String(i + 1).padStart(2, '0') }),
-                el('span', { class: 'showcase-tab-label', text: p.title })
+                el('span', { class: 'showcase-tab-label', text: p.tabLabel || p.title })
             ]);
             slide.setAttribute('aria-labelledby', tab.id);
             tab.addEventListener('click', () => { show(i); stopAuto(); });

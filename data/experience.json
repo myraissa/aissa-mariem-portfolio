@@ -8,16 +8,16 @@
       "location": "Saudi Arabia, remote",
       "bullets": [
         {
-          "text": "Atelier 360: built and run a live fashion SaaS on my own, from design to delivery, including its AI layer with multi-model routing, RAG, fine-tuning and credit-based billing."
+          "text": "Atelier 360: built and run a live fashion SaaS on my own, from design to delivery, including its AI layer with multi-model routing, RAG and credit-based billing."
         },
         {
           "text": "Beem View: architected the AI in our company's management application: task creation, email summaries and daily briefs, running on-premise."
         },
         {
-          "text": "AI Portfolio Advisor: review the group's other projects, such as a clothing sales project and a horse-care AI platform, and design where AI fits in."
+          "text": "AI Portfolio Advisor: review the group's other projects and design where AI fits in."
         },
         {
-          "text": "Work with colleagues and partners in Morocco, Egypt, Saudi Arabia, Oman, India and the UAE, including Dataminder (integration designed, not built yet); presented Atelier 360 at an AI event in Dubai."
+          "text": "Work with colleagues and partners in the UAE, Saudi Arabia, Morocco, Tunisia and other countries, including a social-listening data partner (integration designed, not built yet); presented Atelier 360 at an AI event in Dubai."
         }
       ],
       "stack": [
@@ -62,7 +62,7 @@
       "role": "Generative AI Developer Intern",
       "company": "meddevo / dytab GmbH",
       "dates": "May 2024 – Nov 2024",
-      "location": "Berlin, Germany (remote)",
+      "location": "Berlin, Germany",
       "bullets": [
         {
           "text": "Owned the AI side of the company's first AI product as an intern: a copilot that drafts EU MDR regulatory documents."
@@ -119,7 +119,7 @@
       "school": "National School of Computer Science (ENSI)",
       "dates": "2021 – 2024",
       "location": "Tunis, Tunisia",
-      "note": "One of Tunisia's highest-ranked engineering schools; admitted through the national competitive exam.",
+      "note": "One of Tunisia's highest-ranked engineering schools; admitted through the national competitive exam. Nov 2024 – May 2025: graduation preparation.",
       "pendingNote": "TODO(Mariem): confirm 'top 5% of science graduates' and move it into note"
     },
     {
@@ -133,7 +133,7 @@
       "school": "High school in Sayada, mathematics section",
       "dates": "2019",
       "location": "Sayada, Monastir, Tunisia",
-      "note": "Ranked 1st in the mathematics section of my high school."
+      "note": "Ranked 1st in the mathematics section of my high school (highest grade, awarded for 16/20 or above)."
     }
   ]
 }
