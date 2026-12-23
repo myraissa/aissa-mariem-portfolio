@@ -22,17 +22,18 @@
         "summary": "A live fashion SaaS from design to delivery, built and run on my own.",
         "facts": [
           "20+ AI features, multi-model routing",
-          "RAG, fine-tuning, credit billing",
+          "RAG and credit-based AI billing",
           "Approved by a fashion designer"
         ]
       },
-      "outcome": "Live. AI outputs reviewed and approved by a professional fashion designer."
+      "outcome": "Live. AI outputs reviewed and approved by a professional fashion designer.",
+      "tabLabel": "Atelier 360"
     },
     {
       "id": "beem-view",
       "title": "Beem View",
       "kind": "Internal management app with on-premise AI",
-      "status": "In use",
+      "status": "Internal",
       "summary": "Our company's management application. I architected its AI, which turns tasks and email threads, often in mixed languages, into summaries, new tasks and a daily brief.",
       "stack": [
         "Python",
@@ -50,7 +51,8 @@
           "Runs on-premise, data in-house"
         ]
       },
-      "outcome": "Used across the company, with all data kept in-house."
+      "outcome": "Runs on-premise, so company data stays in-house.",
+      "tabLabel": "Beem View"
     },
     {
       "id": "sign-language-avatar",
@@ -76,7 +78,8 @@
           "My own finger-rotation maths"
         ]
       },
-      "outcome": "Signed sentences at 30 FPS, in Tunisian, French and English sign language."
+      "outcome": "Signed sentences at 30 FPS, in Tunisian, French and English sign language.",
+      "tabLabel": "Sign avatar"
     },
     {
       "id": "regulatory-copilot",
@@ -102,7 +105,8 @@
           "Approved by a regulatory expert"
         ]
       },
-      "outcome": "Drafts approved by a regulatory affairs expert, then tested with early clients."
+      "outcome": "Drafts approved by a regulatory affairs expert, then tested with early clients.",
+      "tabLabel": "Copilot"
     }
   ],
   "advisor": {
@@ -120,6 +124,7 @@
       ]
     },
     "url": "#experience",
-    "linkLabel": "See my experience"
+    "linkLabel": "See my experience",
+    "tabLabel": "Advisor"
   }
 }

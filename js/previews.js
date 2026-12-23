@@ -120,41 +120,61 @@
     }
 
     function sign() {
+        // Left: the whole upper body at true proportions. Right: a zoomed view that follows the hand,
+        // so the 21 hand points are easy to read without making the hand oversized on the body.
         const svg = frame();
-        // The figure gets its own inner viewBox, fitted to the keyframes, so any data set is shown
-        // at its true proportions (never stretched) and as large as the card allows.
-        const fig = s('svg', { x: 0, y: 0, width: 320, height: 142, preserveAspectRatio: 'xMidYMid meet' }, svg);
-        const NS_ = { 'vector-effect': 'non-scaling-stroke', 'stroke-linecap': 'round' };
-        const bodyG = s('g', { class: 'pv-stroke-muted', 'stroke-width': '2.2', ...NS_ }, fig);
-        const head = s('circle', { fill: 'none', class: 'pv-stroke-muted', 'stroke-width': '2', ...NS_ }, fig);
-        const bodyLines = BODY.map(() => s('line', NS_, bodyG));
-        const handG = s('g', { class: 'pv-stroke-accent', 'stroke-width': '1.6' }, fig);
-        const handLines = HAND.map(() => s('line', NS_, handG));
-        const dots = s('g', { class: 'pv-fill-text' }, fig);
-        const handDots = Array.from({ length: 21 }, () => s('circle', {}, dots));
+        const NSS = { 'vector-effect': 'non-scaling-stroke', 'stroke-linecap': 'round' };
+        const figA = s('svg', { x: 0, y: 4, width: 150, height: 138, preserveAspectRatio: 'xMidYMid meet' }, svg);
+        s('rect', { x: 154, y: 8, width: 160, height: 132, rx: 10, class: 'pv-fill-surface pv-stroke-border' }, svg);
+        const figB = s('svg', { x: 156, y: 10, width: 156, height: 128, preserveAspectRatio: 'xMidYMid meet' }, svg);
+        s('text', { x: 164, y: 24, class: 'pv-mono pv-fill-muted', text: 'hand · 21 points' }, svg);
+
+        function layer(fig, withBody, handWidth) {
+            const L = {};
+            if (withBody) {
+                const g = s('g', { class: 'pv-stroke-muted', 'stroke-width': '2', ...NSS }, fig);
+                L.head = s('circle', { fill: 'none', class: 'pv-stroke-muted', 'stroke-width': '1.8', ...NSS }, fig);
+                L.body = BODY.map(() => s('line', NSS, g));
+                L.joints = JOINTS.map(() => s('circle', { class: 'pv-fill-muted' }, fig));
+            } else {
+                L.fore = s('line', { class: 'pv-stroke-border', 'stroke-width': '6', ...NSS }, fig);
+            }
+            const hg = s('g', { class: 'pv-stroke-accent', 'stroke-width': handWidth }, fig);
+            L.hand = HAND.map(() => s('line', NSS, hg));
+            const dg = s('g', { class: 'pv-fill-text' }, fig);
+            L.dots = Array.from({ length: 21 }, () => s('circle', {}, dg));
+            return L;
+        }
         const JOINTS = ['shoulderL', 'shoulderR', 'elbowL', 'elbowR', 'wristL'];
-        const jointDots = JOINTS.map(() => s('circle', { class: 'pv-fill-muted' }, fig));
-        s('text', { x: 312, y: 14, 'text-anchor': 'end', class: 'pv-mono pv-fill-muted', text: '21 hand points · normalised' }, svg);
+        const A = layer(figA, true, '1.4');
+        const lens = s('rect', { fill: 'none', class: 'pv-stroke-accent', 'stroke-width': '1', 'stroke-dasharray': '3 3', ...NSS }, figA);
+        const B = layer(figB, false, '2.4');
         const strip = steps(svg, ['Speech', 'Text', 'Glosses', 'Avatar']);
 
-        let data = null;
+        let data = null, lensH = 30, lensW = 36;
+        const set = (n, o) => { for (const k in o) n.setAttribute(k, o[k]); };
         function fit(json) {
-            const pts = [];
             const r = json.headRadius || 13;
+            const pts = [];
+            let hand = 0;
             json.keyframes.forEach(k => {
                 Object.values(k.body).forEach(p => pts.push(p));
                 k.hand.forEach(p => pts.push(p));
                 pts.push([k.body.head[0] - r, k.body.head[1] - r], [k.body.head[0] + r, k.body.head[1] + r]);
+                const xs = k.hand.map(p => p[0]), ys = k.hand.map(p => p[1]);
+                hand = Math.max(hand, Math.max(...xs) - Math.min(...xs), Math.max(...ys) - Math.min(...ys));
             });
-            const xs = pts.map(p => p[0]), ys = pts.map(p => p[1]);
-            const pad = r * 0.5;
+            const xs = pts.map(p => p[0]), ys = pts.map(p => p[1]), pad = r * 0.5;
             const x0 = Math.min(...xs) - pad, y0 = Math.min(...ys) - pad;
             const w = Math.max(...xs) + pad - x0, h = Math.max(...ys) + pad - y0;
-            fig.setAttribute('viewBox', `${x0} ${y0} ${w} ${h}`);
-            const unit = Math.max(w / 320, h / 142); // user units per pixel of the card
-            head.setAttribute('r', r);
-            handDots.forEach(d => d.setAttribute('r', 1.5 * unit));
-            jointDots.forEach(d => d.setAttribute('r', 2.4 * unit));
+            figA.setAttribute('viewBox', `${x0} ${y0} ${w} ${h}`);
+            const unitA = Math.max(w / 150, h / 138);
+            A.head.setAttribute('r', r);
+            A.dots.forEach(d => d.setAttribute('r', 0.9 * unitA));
+            A.joints.forEach(d => d.setAttribute('r', 2.2 * unitA));
+            lensH = hand * 1.45; lensW = lensH * 156 / 128;
+            const unitB = lensH / 128;
+            B.dots.forEach(d => d.setAttribute('r', 2.6 * unitB));
         }
         fetch('data/sign-loop.json').then(r => r.json()).then(json => {
             data = json;
@@ -176,6 +196,10 @@
             const hand = k(i).hand.map((_, j) => mix(k(i - 1).hand[j], k(i).hand[j], k(i + 1).hand[j], k(i + 2).hand[j]));
             return { body, hand };
         }
+        function drawHand(L, hand) {
+            HAND.forEach(([a, b], i) => set(L.hand[i], { x1: hand[a][0], y1: hand[a][1], x2: hand[b][0], y2: hand[b][1] }));
+            hand.forEach((p, i) => set(L.dots[i], { cx: p[0], cy: p[1] }));
+        }
 
         const api = {
             svg, duration: 4.4, end: 4.4,
@@ -185,23 +209,18 @@
                 strip(api._final ? 4 : lit(t, [0.15, 0.45, 0.75, 1.05]));
                 if (!data) return;
                 const { body, hand } = pose(t);
-                head.setAttribute('cx', body.head[0]); head.setAttribute('cy', body.head[1]);
-                BODY.forEach(([a, b], i) => {
-                    const l = bodyLines[i];
-                    l.setAttribute('x1', body[a][0]); l.setAttribute('y1', body[a][1]);
-                    l.setAttribute('x2', body[b][0]); l.setAttribute('y2', body[b][1]);
-                });
-                // keep the forearm attached to the hand's wrist point
-                bodyLines[5].setAttribute('x2', hand[0][0]); bodyLines[5].setAttribute('y2', hand[0][1]);
-                HAND.forEach(([a, b], i) => {
-                    const l = handLines[i];
-                    l.setAttribute('x1', hand[a][0]); l.setAttribute('y1', hand[a][1]);
-                    l.setAttribute('x2', hand[b][0]); l.setAttribute('y2', hand[b][1]);
-                });
-                hand.forEach((p, i) => { handDots[i].setAttribute('cx', p[0]); handDots[i].setAttribute('cy', p[1]); });
-                JOINTS.forEach((key, i) => {
-                    jointDots[i].setAttribute('cx', body[key][0]); jointDots[i].setAttribute('cy', body[key][1]);
-                });
+                set(A.head, { cx: body.head[0], cy: body.head[1] });
+                BODY.forEach(([a, b], i) => set(A.body[i], { x1: body[a][0], y1: body[a][1], x2: body[b][0], y2: body[b][1] }));
+                set(A.body[5], { x2: hand[0][0], y2: hand[0][1] }); // forearm ends at the hand's wrist point
+                JOINTS.forEach((key, i) => set(A.joints[i], { cx: body[key][0], cy: body[key][1] }));
+                drawHand(A, hand);
+                drawHand(B, hand);
+                set(B.fore, { x1: body.elbowR[0], y1: body.elbowR[1], x2: hand[0][0], y2: hand[0][1] });
+                // the zoom window follows the centre of the hand
+                const cx = hand.reduce((s, p) => s + p[0], 0) / 21, cy = hand.reduce((s, p) => s + p[1], 0) / 21;
+                const vx = cx - lensW / 2, vy = cy - lensH / 2;
+                figB.setAttribute('viewBox', `${vx} ${vy} ${lensW} ${lensH}`);
+                set(lens, { x: vx, y: vy, width: lensW, height: lensH });
             }
         };
         return api;

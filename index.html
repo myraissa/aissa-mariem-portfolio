@@ -74,7 +74,8 @@
         <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
             stroke-linecap="round">
             <circle cx="12" cy="12" r="4" />
-            <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+            <path
+                d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
         </symbol>
         <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
             stroke-linecap="round" stroke-linejoin="round">
@@ -84,8 +85,7 @@
             stroke-linecap="round">
             <path d="M4 7h16M4 12h16M4 17h16" />
         </symbol>
-        <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-            stroke-linecap="round">
+        <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
             <path d="M6 6l12 12M18 6 6 18" />
         </symbol>
     </svg>
@@ -103,12 +103,18 @@
             </nav>
             <div class="nav-actions">
                 <button type="button" class="icon-btn" data-theme-toggle aria-label="Switch theme">
-                    <svg class="theme-icon-light" aria-hidden="true"><use href="#i-moon" /></svg>
-                    <svg class="theme-icon-dark" aria-hidden="true"><use href="#i-sun" /></svg>
+                    <svg class="theme-icon-light" aria-hidden="true">
+                        <use href="#i-moon" />
+                    </svg>
+                    <svg class="theme-icon-dark" aria-hidden="true">
+                        <use href="#i-sun" />
+                    </svg>
                 </button>
                 <button type="button" class="icon-btn menu-btn" data-menu-toggle aria-controls="navLinks"
                     aria-expanded="false" aria-label="Menu">
-                    <svg aria-hidden="true"><use href="#i-menu" /></svg>
+                    <svg aria-hidden="true">
+                        <use href="#i-menu" />
+                    </svg>
                 </button>
             </div>
         </div>
@@ -119,28 +125,39 @@
         <section class="hero" id="top" aria-labelledby="heroTitle">
             <div class="container hero-grid">
                 <div>
-                    <p class="eyebrow mono"><span class="status-dot" aria-hidden="true"></span>Open to relocation · EU and UAE</p>
+                    <p class="eyebrow mono"><span class="status-dot" aria-hidden="true"></span>Open to relocation · EU
+                        and UAE</p>
                     <h1 id="heroTitle">Mariem Aissa <span class="hero-role">AI Engineer</span></h1>
                     <p class="hero-line">I build AI products people use, from the prompt to the interface, and test
                         them before they ship.</p>
                     <div class="hero-actions">
                         <a class="btn btn-primary" href="#" data-cv download hidden>
-                            <svg aria-hidden="true"><use href="#i-down" /></svg>Download CV
+                            <svg aria-hidden="true">
+                                <use href="#i-down" />
+                            </svg>Download CV
                         </a>
                         <a class="btn btn-primary" href="#work">View work
-                            <svg aria-hidden="true"><use href="#i-arrow" /></svg></a>
+                            <svg aria-hidden="true">
+                                <use href="#i-arrow" />
+                            </svg></a>
                         <a class="btn btn-ghost" href="#contact">Contact</a>
                     </div>
                     <p class="hero-meta mono">
-                        <span>Arabic · French · English</span><strong>Visa sponsorship required, done before in Germany</strong>
+                        <span>Arabic · French · English</span><strong>Visa sponsorship required, done before in
+                            Germany</strong>
                     </p>
                 </div>
 
-                <section class="showcase" id="showcase" aria-roledescription="carousel" aria-label="My work at a glance">
+                <section class="showcase" id="showcase" aria-roledescription="carousel"
+                    aria-label="My work at a glance">
                     <div class="showcase-head">
                         <span class="mono">My work at a glance</span>
-                        <button type="button" class="showcase-pause" id="showcasePause" aria-label="Pause the slideshow" hidden>
-                            <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+                        <button type="button" class="showcase-pause" id="showcasePause" aria-label="Pause the slideshow"
+                            hidden>
+                            <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+                                <rect x="6" y="5" width="4" height="14" rx="1" />
+                                <rect x="14" y="5" width="4" height="14" rx="1" />
+                            </svg>
                         </button>
                     </div>
                     <div class="showcase-slides" id="showcaseSlides" aria-live="off"></div>
@@ -153,9 +170,10 @@
         <section class="proof" aria-label="Highlights">
             <div class="container">
                 <ul>
-                    <li><strong>20+</strong><span>AI features in Atelier 360, the live fashion SaaS I built on my own</span></li>
-                    <li><strong>8 countries</strong><span>colleagues and partners in Saudi Arabia, Germany, Tunisia, Morocco, Egypt, Oman, India and the UAE</span></li>
-                    <li><strong>1st</strong><span>AI product of a German MedTech software company; I owned its AI side</span></li>
+                    <li><strong>20+</strong><span>AI features in Atelier 360, a live fashion platform</span></li>
+                    <li><strong>Global teams</strong><span>UAE, Saudi Arabia, Morocco, Tunisia and Germany. I adapt fast to new cultures, and every team valued it.</span></li>
+                    <li><strong>1st</strong><span>AI product of a German MedTech software company; I owned its AI
+                            side</span></li>
                     <li><strong>Top grade</strong><span>German work reference (Arbeitszeugnis)</span></li>
                 </ul>
             </div>
@@ -193,7 +211,8 @@
                 <div class="section-head reveal">
                     <span class="section-num mono">03 / What people say</span>
                     <h2 id="refsTitle">From my reference letters</h2>
-                    <p>Early in my career, my managers have trusted me to lead key projects. Here is how they describe my
+                    <p>Early in my career, my managers have trusted me to lead key projects. Here is how they describe
+                        my
                         work, quoted from their signed reference letters (available on request).</p>
                 </div>
                 <div class="refs" id="refs"></div>
@@ -308,7 +327,9 @@
                     <p id="refDialogMeta"></p>
                 </div>
                 <button type="button" class="icon-btn" data-close-dialog aria-label="Close">
-                    <svg aria-hidden="true"><use href="#i-x" /></svg>
+                    <svg aria-hidden="true">
+                        <use href="#i-x" />
+                    </svg>
                 </button>
             </div>
             <div class="dialog-body" id="refDialogBody"></div>
