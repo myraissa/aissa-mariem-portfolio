@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Regulatory copilot · Case study · Mariem Aissa</title>
+    <meta name="description" content="Case study: a regulatory copilot for EU MDR documents, the first AI product of meddevo / dytab GmbH, built with RAG and GPT-4 by Mariem Aissa.">
+    <link rel="canonical" href="https://myraissa.github.io/aissa-mariem-portfolio/work/regulatory-copilot.html">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Regulatory copilot · Case study · Mariem Aissa">
+    <meta property="og:description" content="The company&#x27;s first AI product: a copilot that helps medical device makers draft EU MDR regulatory documents.">
+    <meta property="og:url" content="https://myraissa.github.io/aissa-mariem-portfolio/work/regulatory-copilot.html">
+    <meta property="og:image" content="https://myraissa.github.io/aissa-mariem-portfolio/images/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Regulatory copilot · Case study · Mariem Aissa">
+    <meta name="twitter:description" content="The company&#x27;s first AI product: a copilot that helps medical device makers draft EU MDR regulatory documents.">
+    <meta name="twitter:image" content="https://myraissa.github.io/aissa-mariem-portfolio/images/og-image.png">
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="../favicon.png" type="image/png" sizes="64x64">
+    <script>
+        (function () {
+            var t = null;
+            try { t = localStorage.getItem('theme'); } catch (e) { }
+            if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            document.documentElement.setAttribute('data-theme', t);
+        })();
+    </script>
+    <link rel="preload" href="../fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../css/site.css">
+</head>
+
+<body data-root="../">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Shared SVG icons -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+        <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14M13 6l6 6-6 6" />
+        </symbol>
+        <symbol id="i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 4v12M6 11l6 6 6-6M5 20h14" />
+        </symbol>
+        <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+        </symbol>
+        <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" />
+        </symbol>
+        <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+        </symbol>
+        <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round">
+            <path d="M6 6l12 12M18 6 6 18" />
+        </symbol>
+    </svg>
+
+    <header class="nav">
+        <div class="container">
+            <a class="nav-brand" href="../index.html"><span class="nav-mark mono" aria-hidden="true">MA</span>Mariem Aissa</a>
+            <nav aria-label="Main">
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="../index.html#work" aria-current="true">Work</a></li>
+                    <li><a href="../index.html#experience">Experience</a></li>
+                    <li><a href="../index.html#references">References</a></li>
+                    <li><a href="../index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <button type="button" class="icon-btn" data-theme-toggle aria-label="Switch theme">
+                    <svg class="theme-icon-light" aria-hidden="true"><use href="#i-moon" /></svg>
+                    <svg class="theme-icon-dark" aria-hidden="true"><use href="#i-sun" /></svg>
+                </button>
+                <button type="button" class="icon-btn menu-btn" data-menu-toggle aria-controls="navLinks"
+                    aria-expanded="false" aria-label="Menu">
+                    <svg aria-hidden="true"><use href="#i-menu" /></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+        <header class="cs-hero container">
+            <p class="crumbs mono"><a href="../index.html#work">Work</a> / Generative AI, at meddevo / dytab GmbH (Germany)</p>
+            <h1>Regulatory copilot</h1>
+            <p class="cs-lede">The company&#x27;s first AI product: a copilot that helps medical device makers draft EU MDR regulatory documents.</p>
+            <dl class="cs-meta">
+                <div><dt class="mono">Role</dt><dd>Generative AI Developer Intern</dd></div>
+                <div><dt class="mono">Company</dt><dd>meddevo / dytab GmbH</dd></div>
+                <div><dt class="mono">When</dt><dd>May 2024 – Nov 2024</dd></div>
+                <div><dt class="mono">Where</dt><dd>Berlin, Germany (remote)</dd></div>
+            </dl>
+        </header>
+
+        <div class="container cs-body">
+            <section class="cs-block reveal">
+                <h2><span class="mono">01</span>Problem</h2>
+                <div>
+                    <p>Under the EU Medical Device Regulation (MDR), manufacturers have to write long technical documents that must be accurate and traceable. Drafting them by hand is slow.</p>
+                </div>
+            </section>
+
+            <section class="cs-block reveal">
+                <h2><span class="mono">02</span>My role</h2>
+                <div>
+                    <p>As an intern, I owned the AI side of the product, working with senior engineers and a regulatory affairs expert in an Agile team using Scrum. I lived in Berlin on a German work visa, arranged with the company&#x27;s support.</p>
+                </div>
+            </section>
+
+            <section class="cs-block reveal">
+                <h2><span class="mono">03</span>What I built</h2>
+                <div>
+                    <ul>
+                        <li>Retrieval-augmented generation (RAG) with GPT-4 and OpenAI Assistants, grounded in EU MDR knowledge.</li>
+                        <li>Answers streamed to the user with Server-Sent Events.</li>
+                        <li>A workflow engine with document templates, in TypeScript, Angular, NestJS and MongoDB.</li>
+                        <li>Prompt engineering to make the drafts more useful for customers.</li>
+                        <li>85% test coverage, and sharing my knowledge of AI systems with the team.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="cs-block reveal">
+                <h2><span class="mono">04</span>How it works</h2>
+                <div>
+                    <ol class="flow" style="--steps:5" aria-label="Flow, step by step">
+                        <li><strong>Request</strong><span>a document section to draft</span></li>
+                        <li><strong>Retrieve</strong><span>relevant EU MDR context (RAG)</span></li>
+                        <li><strong>Draft</strong><span>GPT-4 and OpenAI Assistants</span></li>
+                        <li><strong>Stream</strong><span>text arrives live (SSE)</span></li>
+                        <li><strong>Review</strong><span>the expert edits and approves</span></li>
+                    </ol>
+                </div>
+            </section>
+
+            <section class="cs-block reveal">
+                <h2><span class="mono">05</span>Result</h2>
+                <div>
+                    <p>To judge quality, a regulatory affairs expert reviewed the drafts and approved them, then shared the copilot with clients who work on these documents. It was tested with early clients.</p>
+                    <blockquote style="margin:1.2rem 0 0;padding-left:1rem;border-left:3px solid var(--accent);font-family:var(--font-head);font-size:1.15rem">Even when the workload was very high, Ms. Aissa proved to be a resilient employee and went above and beyond the call of duty.</blockquote>
+                    <p class="mono" style="color:var(--muted);margin-top:.5rem">Michael Kania, CEO, dytab GmbH · reference letter</p>
+                </div>
+            </section>
+
+            <section class="cs-block reveal">
+                <h2><span class="mono">06</span>Stack</h2>
+                <div>
+                    <ul class="tags" style="padding:0"><li>GPT-4</li> <li>OpenAI Assistants</li> <li>RAG</li> <li>Server-Sent Events</li> <li>TypeScript</li> <li>Angular</li> <li>NestJS</li> <li>MongoDB</li></ul>
+                    <p style="margin-top:1.2rem;color:var(--muted);font-size:.9rem">Client information is confidential. No screenshots of internal tools are shown.</p>
+                </div>
+            </section>
+
+            <nav class="cs-next" aria-label="More case studies">
+                <a href="sign-language-avatar.html"><span class="mono">← Previous</span><strong>Sign-language avatar</strong></a>
+                <a href="atelier-360.html" style="text-align:right"><span class="mono">Next →</span><strong>Atelier 360</strong></a>
+            </nav>
+        </div>
+
+        <section class="section">
+            <div class="container contact">
+                <div>
+                    <h2>Let's talk.</h2>
+                    <p class="contact-lede">Open to roles in Europe and the UAE, with relocation. Visa sponsorship required: I've done it before, for my role in Germany.</p>
+                </div>
+                <ul class="contact-links">
+                    <li data-email-wrap><a href="#" data-email><span>Email</span><span class="mono" data-email-text></span></a></li>
+                    <li><a href="https://linkedin.com/in/mariem-aissa-b16244222" rel="noopener" target="_blank"><span>LinkedIn</span><span class="mono">mariem-aissa</span></a></li>
+                    <li><a href="https://github.com/myraissa" rel="noopener" target="_blank"><span>GitHub</span><span class="mono">myraissa</span></a></li>
+                    <li data-cv-wrap hidden><a href="#" data-cv download><span>CV</span><span class="mono">PDF</span></a></li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© <span data-year>2026</span> Mariem Aissa · AI Engineer</p>
+            <p><a href="../index.html">Back to the portfolio</a></p>
+        </div>
+    </footer>
+
+    <script src="../js/site.js" defer></script>
+</body>
+
+</html>

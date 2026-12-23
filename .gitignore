@@ -2,3 +2,6 @@ venv/
 node_modules/
 .env
 .DS_Store
+# Unblurred originals: keep local, the site uses the blurred copies
+videos/customized.mp4
+videos/video-to-sign.mp4

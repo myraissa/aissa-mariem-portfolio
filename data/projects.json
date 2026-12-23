@@ -1,0 +1,125 @@
+{
+  "_note": "Cards in 'Selected work' show summary, outcome and stack; the hero card shows 'teaser' (max 2 lines, 3 bullets of max 6 words). Each fact should appear in one place only. Keep text at skill level: no internal screenshots or costs.",
+  "projects": [
+    {
+      "id": "atelier-360",
+      "title": "Atelier 360",
+      "kind": "AI fashion SaaS, built on my own",
+      "status": "Live",
+      "summary": "A multi-tenant SaaS that runs a fashion house from design to delivery, with AI at every step. I built it on my own and run it: product, architecture, AI, testing and deployment.",
+      "stack": [
+        "TypeScript",
+        "React",
+        "Image and text generation models",
+        "RAG",
+        "Web scraping",
+        "Vitest"
+      ],
+      "visual": "atelier",
+      "url": "work/atelier-360.html",
+      "teaser": {
+        "company": "Dal Digital",
+        "summary": "A live fashion SaaS from design to delivery, built and run on my own.",
+        "facts": [
+          "20+ AI features, multi-model routing",
+          "RAG, fine-tuning, credit billing",
+          "Approved by a fashion designer"
+        ]
+      },
+      "outcome": "Live. AI outputs reviewed and approved by a professional fashion designer."
+    },
+    {
+      "id": "beem-view",
+      "title": "Beem View",
+      "kind": "Internal management app with on-premise AI",
+      "status": "In use",
+      "summary": "Our company's management application. I architected its AI, which turns tasks and email threads, often in mixed languages, into summaries, new tasks and a daily brief.",
+      "stack": [
+        "Python",
+        "LLMs",
+        "Docker"
+      ],
+      "visual": "beem",
+      "url": "work/beem-view.html",
+      "teaser": {
+        "company": "Dal Digital",
+        "summary": "Our company's management app. I architected its AI.",
+        "facts": [
+          "Email and thread summaries",
+          "Tasks created from conversations",
+          "Runs on-premise, data in-house"
+        ]
+      },
+      "outcome": "Used across the company, with all data kept in-house."
+    },
+    {
+      "id": "sign-language-avatar",
+      "title": "Sign-language avatar",
+      "kind": "Computer vision and NLP, at Tradrly",
+      "status": "Delivered",
+      "summary": "Speech or text in, a 3D avatar signing it out. I built the NLP and motion pipeline, from speech to glosses to smooth signed sentences.",
+      "stack": [
+        "Python",
+        "MediaPipe",
+        "OpenCV",
+        "spaCy",
+        "Gemini"
+      ],
+      "visual": "sign",
+      "url": "work/sign-language-avatar.html",
+      "teaser": {
+        "company": "Tradrly",
+        "summary": "Speech to text, text to glosses, glosses to a signing 3D avatar.",
+        "facts": [
+          "Speech-to-text and NLP cleaning",
+          "Glosses joined into smooth sentences",
+          "My own finger-rotation maths"
+        ]
+      },
+      "outcome": "Signed sentences at 30 FPS, in Tunisian, French and English sign language."
+    },
+    {
+      "id": "regulatory-copilot",
+      "title": "Regulatory copilot",
+      "kind": "Generative AI, at meddevo / dytab",
+      "status": "Tested with early clients",
+      "summary": "A copilot that drafts EU MDR documents for medical device makers, grounded in regulatory sources with RAG. I owned the AI side as an intern.",
+      "stack": [
+        "GPT-4",
+        "RAG",
+        "Angular",
+        "NestJS",
+        "MongoDB"
+      ],
+      "visual": "copilot",
+      "url": "work/regulatory-copilot.html",
+      "teaser": {
+        "company": "meddevo / dytab GmbH",
+        "summary": "The company's first AI product: drafts EU MDR documents with RAG.",
+        "facts": [
+          "GPT-4 with retrieval (RAG)",
+          "Answers streamed live",
+          "Approved by a regulatory expert"
+        ]
+      },
+      "outcome": "Drafts approved by a regulatory affairs expert, then tested with early clients."
+    }
+  ],
+  "advisor": {
+    "id": "advisor",
+    "title": "AI Portfolio Advisor",
+    "kind": "Advisory role",
+    "status": "Ongoing",
+    "teaser": {
+      "company": "Dal Arabia",
+      "summary": "I review the group's other projects and design where AI fits.",
+      "facts": [
+        "Works with partners worldwide",
+        "Company needs to engineering",
+        "End-to-end release testing"
+      ]
+    },
+    "url": "#experience",
+    "linkLabel": "See my experience"
+  }
+}

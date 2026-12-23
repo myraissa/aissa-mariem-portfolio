@@ -1,5 +1,5 @@
 {
-  "_note": "Quotes are word for word from the signed letters. Personal data (date of birth, addresses, stamps) is left out on purpose. Every 'excerpt' must appear word for word in the same version's fullText; js/main.js warns in the console if not.",
+  "_note": "Quotes are word for word from the signed letters. dytab issued the letter in German (original) and in English (their own, shorter English version). Personal data (date of birth, addresses) is left out. An excerpt can be several passages; the site joins them with an ellipsis.",
   "references": [
     {
       "id": "tradrly",
@@ -9,17 +9,20 @@
       "country": "Tunisia",
       "date": "March 2026",
       "logo": {
-        "src": "images/tradrly.jpeg",
+        "src": "images/logos/tradrly.webp",
         "alt": "Tradrly logo",
-        "width": 200,
-        "height": 200
+        "width": 64,
+        "height": 64
       },
       "defaultLang": "en",
       "versions": {
         "en": {
           "lang": "en",
           "label": "English",
-          "excerpt": "Her capacity to quickly understand complex concepts and transform them into practical solutions has been highly valuable to our team.",
+          "excerpt": [
+            "Her capacity to quickly understand complex concepts and transform them into practical solutions has been highly valuable to our team.",
+            "She communicates effectively, adapts well to challenges, and consistently meets deadlines."
+          ],
           "fullText": [
             "I am pleased to write this recommendation letter in support of Ms. Mariem Aissa.",
             "Ms. Mariem Aissa has worked with us at Tradrly as a Data Scientist for a period of 10 months. During this time, she demonstrated strong technical skills, professionalism, and a high level of commitment to her work.",
@@ -38,10 +41,10 @@
       "country": "Germany",
       "date": "November 2024",
       "logo": {
-        "src": "images/meddevo-logo.png",
+        "src": "images/logos/meddevo.webp",
         "alt": "meddevo logo",
-        "width": 561,
-        "height": 589
+        "width": 64,
+        "height": 64
       },
       "defaultLang": "en",
       "versions": {
@@ -49,7 +52,10 @@
           "lang": "en",
           "label": "English version (issued by dytab)",
           "toggleLabel": "Read the English version",
-          "excerpt": "She approached difficult tasks with great enthusiasm and always found sensible and practicable solutions.",
+          "excerpt": [
+            "She approached difficult tasks with great enthusiasm and always found sensible and practicable solutions.",
+            "Ms. Aissa proved to be a resilient employee and went above and beyond the call of duty."
+          ],
           "fullText": [
             "As part of her role, Ms. Aissa took on the following tasks in particular:",
             "• Development of an AI tool to support our customers in creating documents required for regulatory purposes using OpenAI",
@@ -67,7 +73,10 @@
           "lang": "de",
           "label": "German original",
           "toggleLabel": "Read the German original",
-          "excerpt": "Schwierige Aufgaben ging sie mit großem Elan an und fand dabei immer sinnvolle und praktikable Lösungen.",
+          "excerpt": [
+            "Schwierige Aufgaben ging sie mit großem Elan an und fand dabei immer sinnvolle und praktikable Lösungen.",
+            "Wir waren mit ihren Leistungen jederzeit äußerst zufrieden."
+          ],
           "fullText": [
             "Im Rahmen Ihrer Tätigkeit übernahm Frau Aissa insbesondere folgende Aufgaben:",
             "• Entwicklung eines KI-Tools zur Unterstützung unserer Kunden bei der Erstellung von Dokumenten, die für regulatorische Zwecke erforderlich sind, unter Verwendung von OpenAI",
