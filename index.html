@@ -37,15 +37,13 @@
                 I focus on <strong>shipping reliable AI products</strong> — from idea to deployment.
             </p>
 
-            <div class="hero-pills">
-                <a class="pill" href="mailto:mariem.aissa@ensi-uma.tn">
-                    <i class="bi bi-envelope"></i>
+            <p class="hero-availability">Open to relocation (EU, UAE) · Visa sponsorship required</p>
 
-                    <span>mariem.aissa@ensi-uma.tn</span>
-                </a>
-                <a class="pill" href="tel:+21650828084">
-                    <i class="bi bi-telephone"></i>
-                    <span>+216 50 828 084</span>
+            <div class="hero-pills">
+                <!-- TODO(Mariem): personal email. Replace TODO-personal-email here, in the contact section and in Bridgsign.html. -->
+                <a class="pill" href="mailto:TODO-personal-email">
+                    <i class="bi bi-envelope" aria-hidden="true"></i>
+                    <span>Email</span>
                 </a>
                 <a class="pill" href="https://linkedin.com/in/mariem-aissa-b16244222" target="_blank" rel="noopener">
                     <i class="bi bi-linkedin"></i>
@@ -82,57 +80,84 @@
                 <article class="experience-card">
                     <div class="exp-header">
                         <div class="exp-title-group">
-                            <h3 class="exp-title">AI Engineer (LLM Systems)</h3>
-                            <p class="exp-company">DAL Digital</p>
+                            <h3 class="exp-title">AI Engineer and AI Portfolio Advisor</h3>
+                            <p class="exp-company">Dal Arabia Holding (DAL Digital)</p>
                         </div>
                         <div class="exp-meta">
                             <span class="exp-period">Mar 2026 – Present</span>
-                            <span class="exp-location">Saudi Arabia (Remote)</span>
+                            <span class="exp-location">Saudi Arabia, remote</span>
                         </div>
                     </div>
 
+                    <p class="exp-project-label"><strong>Atelier 360</strong> — AI fashion platform</p>
                     <ul class="exp-highlights">
-                        <li>Building Beem View Docker-based on-premise LLM system for secure,
-                            privacy-preserving project data management; eliminates sensitive data exposure across
-                            task, project, and sub-company levels.</li>
-                        <li>Designed multi-level data pipeline: task-level summarisation, translation &amp; topic
-                            clustering through to sub-company historical performance analytics.</li>
-                        <li>Engineered automated PDF report generation for investor &amp; stakeholder reporting
-                            (budget overviews, employee directories, project status).</li>
+                        <li>Built Atelier 360 from scratch and remain responsible for all of it; demoed it to users and
+                            presented it at an AI event in Dubai.
+                            <!-- TODO(Mariem): event name, if public --></li>
+                        <li>Designed 15+ generative AI features (sketches, virtual try-on, tech packs, style transfer,
+                            trend forecasting) and refined the outputs with a fashion designer in Morocco.</li>
+                        <li>Built usage-based AI billing on the OpenAI API: credits are held before each call, charged
+                            on confirmed tokens and returned when a job fails.</li>
+                        <li>Secured the AI endpoints with role and permission checks, per-user rate limits, input caps,
+                            SVG cleaning and prompts kept out of logs; automated tests with Vitest.</li>
+                        <li>Designed a social-listening data integration with four routes (scheduled export, webhook,
+                            REST API, read-only access); designed, not built yet.</li>
                     </ul>
+                    <div class="tech-stack">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">TypeScript</span>
+                        <span class="tech-tag">Convex</span>
+                        <span class="tech-tag">OpenAI API</span>
+                        <span class="tech-tag">Tailwind</span>
+                        <span class="tech-tag">Vitest</span>
+                    </div>
 
+                    <p class="exp-project-label"><strong>Beem View</strong> — on-premise AI for project management</p>
+                    <ul class="exp-highlights">
+                        <li>Architected all of Beem View's AI: task creation, summaries of mixed-language threads and
+                            daily executive briefs, running on-premise in Docker.</li>
+                        <!-- TODO(Mariem): the old card also claimed "automated PDF report generation for investor and
+                             stakeholder reporting" and "sub-company historical performance analytics". They are not in
+                             the brief's facts, so they are removed. Re-add only if they are on your CV and fine to share. -->
+                    </ul>
                     <div class="tech-stack">
                         <span class="tech-tag">Python</span>
-                        <span class="tech-tag">LLM (On-Premise)</span>
                         <span class="tech-tag">Docker</span>
-                        <span class="tech-tag">OpenCV</span>
-                        <span class="tech-tag">PDF Generation</span>
+                        <span class="tech-tag">On-premise LLM</span>
+                        <span class="tech-tag">NLP</span>
                     </div>
+
+                    <p class="exp-advisory-note">
+                        As <strong>AI Portfolio Advisor</strong>, I review and design the AI architecture for the
+                        group's other products (for example a horse-care analysis app) and run end-to-end testing of
+                        every product in the portfolio before release.
+                    </p>
                 </article>
+
                 <!-- Experience 1: Tradrly -->
                 <article class="experience-card">
                     <div class="exp-header">
                         <div class="exp-title-group">
-                            <h3 class="exp-title">AI Engineer (Computer Vision, NLP, GenAI)</h3>
-                            <p class="exp-company">Tradrly (BridgSign Startup)</p>
+                            <h3 class="exp-title">AI Engineer, Computer Vision and NLP</h3>
+                            <p class="exp-company">Tradrly</p>
+                            <!-- TODO(Mariem): "BridgSign startup" and "launched January 2026" removed; re-add only if you confirm. -->
                         </div>
                         <div class="exp-meta">
                             <span class="exp-period">May 2025 – Feb 2026</span>
-                            <span class="exp-location">Tunisia</span>
+                            <span class="exp-location">Tunisia, on-site</span>
                         </div>
                     </div>
 
                     <ul class="exp-highlights">
-                        <li><strong>Developed startup project solution launched January 2026</strong> – Building
-                            end-to-end sign language translation system</li>
-                        <li>Built Flask API converting text/video/audio → Tunisian sign language animation (30 FPS
-                            real-time playback)</li>
-                        <li>Created 1000+ sign motion dataset: pose extraction, torso normalization, FK finger-rotation
-                            solving and facial blendshape integration</li>
-                        <li>Engineered LLM-based grammar engine (spaCy, Gemini API) for text→gloss transformations</li>
-                        <li>Smoothed motion sequences using Savitzky-Golay filtering + cubic-spline interpolation (73%
-                            jitter reduction)</li>
-                        <li>Mentoring 2 interns on dictionary expansion and pipeline extensions</li>
+                        <li>Built a sign-language pipeline from 1000+ expert-recorded videos: extraction, cleaning and
+                            normalisation.</li>
+                        <li>Normalised the skeleton for position, wrote my own maths for finger rotations and drove
+                            facial expressions with blendshapes.</li>
+                        <li>Joined single signs into sentences with smooth transitions (Savitzky–Golay filtering, cubic
+                            splines) at 30 FPS; 73% less jitter.<!-- TODO(Mariem): confirm 73% jitter reduction --></li>
+                        <li>Input in Tunisian Arabic, Arabic, French and English: speech recognition plus an NLP layer
+                            (spaCy, Gemini) that turns text into sign gloss.</li>
+                        <li>Mentored 2 interns.</li>
                     </ul>
 
                     <div class="tech-stack">
@@ -152,25 +177,24 @@
                 <article class="experience-card">
                     <div class="exp-header">
                         <div class="exp-title-group">
-                            <h3 class="exp-title">Generative AI Developer</h3>
-                            <p class="exp-company">dytab GmbH (meddevo)</p>
+                            <h3 class="exp-title">Generative AI Developer Intern</h3>
+                            <p class="exp-company">meddevo / dytab GmbH</p>
                         </div>
                         <div class="exp-meta">
                             <span class="exp-period">May 2024 – Nov 2024</span>
-                            <span class="exp-location">Germany (Remote)</span>
+                            <span class="exp-location">Germany, remote</span>
                         </div>
                     </div>
 
                     <ul class="exp-highlights">
-                        <li><strong>60% reduction in documentation time, 50% accuracy improvement</strong> – AI copilot
-                            for regulatory compliance</li>
-                        <li>Implemented RAG system with GPT-4 and EU MDR knowledge bases for context-aware generation
-                        </li>
-                        <li>Designed streaming infrastructure using Server-Sent Events for real-time AI feedback</li>
-                        <li>Built AI workflow engine (Angular + NestJS + MongoDB) with customizable compliance templates
-                        </li>
-                        <li>Achieved 85% test coverage ensuring production reliability for MedTech documentation</li>
-                        <li>Optimized prompts improving response precision by 40%</li>
+                        <li>Built the company's first AI product: a copilot that drafts EU MDR regulatory documents,
+                            with senior engineers and the head of regulatory affairs; tested with early clients.</li>
+                        <li><strong>60% less documentation time, 50% better accuracy</strong>
+                            <!-- TODO(Mariem): confirm 60% and 50% --></li>
+                        <li>RAG with GPT-4 and OpenAI Assistants; streaming answers with Server-Sent Events.</li>
+                        <li>Workflow engine in TypeScript, Angular, NestJS and MongoDB, with 85% test coverage.</li>
+                        <li>Prompt work that made answers 40% more precise.
+                            <!-- TODO(Mariem): confirm 40% prompt precision --></li>
                     </ul>
 
                     <div class="tech-stack">
@@ -187,17 +211,18 @@
                 <article class="experience-card">
                     <div class="exp-header">
                         <div class="exp-title-group">
-                            <h3 class="exp-title">Full-Stack Developer</h3>
+                            <h3 class="exp-title">Full-Stack Developer Intern</h3>
                             <p class="exp-company">OAK Visuals</p>
                         </div>
                         <div class="exp-meta">
                             <span class="exp-period">Jul 2023 – Aug 2023</span>
-                            <span class="exp-location">Tunisia</span>
+                            <span class="exp-location">Tunisia, remote</span>
                         </div>
                     </div>
 
                     <ul class="exp-highlights">
-                        <li>Designed unified AI interface improving developer productivity by 25%</li>
+                        <li>Designed unified AI interface improving developer productivity by 25%
+                            <!-- TODO(Mariem): confirm 25% productivity --></li>
                         <li>Built React.js frontend with Python Flask integration</li>
                     </ul>
 
@@ -231,6 +256,7 @@
                         <p class="education-highlight">
                             Top-ranked Tunisian engineering school; admitted via national competitive exam (top 5% of
                             science graduates)
+                            <!-- TODO(Mariem): confirm "top 5% of science graduates" -->
                         </p>
 
                         <div class="education-meta">
@@ -257,126 +283,36 @@
         </div>
     </section>
 
-    <!-- Testimonials Section -->
-    <section class="section">
+    <!-- Testimonials Section: cards are rendered by js/main.js from data/references.json -->
+    <section id="references" class="section" aria-labelledby="referencesTitle">
         <div class="container">
             <div class="section-header">
-                <h2>What People Say</h2>
+                <h2 id="referencesTitle">What People Say</h2>
                 <div class="section-divider"></div>
             </div>
 
-            <div class="testimonials-wrapper">
-                <div class="testimonials-slider">
-                    <div class="testimonials-track" id="testimonialsTrack">
-
-
-                        <!-- Slide 2: Michael Kania / dytab (English) -->
-                        <article class="testimonial-card">
-                            <div class="testimonial-company-logo">
-                                <img src="images/logo med.png" alt="dytab GmbH" class="testimonial-logo-img"
-                                    onerror="this.style.display='none'">
-                                <span class="testimonial-logo-name">dytab GmbH</span>
-                            </div>
-                            <div class="testimonial-quote"><i class="bi bi-quote"></i></div>
-                            <blockquote class="testimonial-excerpt">
-                                Always extremely motivated, approaching difficult tasks with great enthusiasm. Extremely
-                                reliable — her working style characterized by very careful planning and a systematic
-                                approach.
-                            </blockquote>
-                            <button class="testimonial-read-more" onclick="openTestimonialModal(1)">
-                                <i class="bi bi-arrow-right-circle"></i> Read full reference
-                            </button>
-                            <div class="testimonial-footer">
-                                <div class="testimonial-author">
-                                    <strong>Michael Kania, CEO</strong>
-                                    <span>dytab GmbH (Germany) • November 2024</span>
-                                </div>
-                            </div>
-                            <p class="testimonial-note">Full reference letter available upon request</p>
-                        </article>
-
-                        <!-- Slide 3: Michael Kania / dytab (German original) -->
-                        <article class="testimonial-card">
-                            <div class="testimonial-company-logo">
-                                <img src="images/logo med.png" alt="dytab GmbH" class="testimonial-logo-img"
-                                    onerror="this.style.display='none'">
-                                <span class="testimonial-logo-name">dytab GmbH — Originalzeugnis</span>
-                            </div>
-                            <div class="testimonial-quote"><i class="bi bi-quote"></i></div>
-                            <blockquote class="testimonial-excerpt">
-                                Stets äußerst motivierte Mitarbeiterin. Schwierige Aufgaben ging sie mit großem Elan an
-                                und fand dabei immer sinnvolle und praktikable Lösungen.
-                            </blockquote>
-                            <button class="testimonial-read-more" onclick="openTestimonialModal(2)">
-                                <i class="bi bi-arrow-right-circle"></i> Vollständige Referenz lesen
-                            </button>
-                            <div class="testimonial-footer">
-                                <div class="testimonial-author">
-                                    <strong>Michael Kania, CEO</strong>
-                                    <span>dytab GmbH (Germany) • November 2024</span>
-                                </div>
-                            </div>
-                            <p class="testimonial-note">Vollständiges Referenzschreiben auf Anfrage</p>
-                        </article>
-                        <!-- Slide 1: Salah Sammari / Tradrly -->
-                        <article class="testimonial-card">
-                            <div class="testimonial-company-logo">
-                                <img src="images/tradrly.jpeg" alt="Tradrly" class="testimonial-logo-img"
-                                    onerror="this.style.display='none'">
-                                <span class="testimonial-logo-name">Tradrly</span>
-                            </div>
-                            <div class="testimonial-quote"><i class="bi bi-quote"></i></div>
-                            <blockquote class="testimonial-excerpt">
-                                Strong technical skills, professionalism, and a high level of commitment. Her capacity
-                                to quickly understand complex concepts and transform them into practical solutions has
-                                been highly valuable.
-                            </blockquote>
-                            <button class="testimonial-read-more" onclick="openTestimonialModal(0)">
-                                <i class="bi bi-arrow-right-circle"></i> Read full reference
-                            </button>
-                            <div class="testimonial-footer">
-                                <div class="testimonial-author">
-                                    <strong>Salah Sammari, CEO</strong>
-                                    <span>Tradrly (Tunisia) • February 2026</span>
-                                </div>
-                            </div>
-                            <p class="testimonial-note">Full reference letter available upon request</p>
-                        </article>
-
-                    </div>
-                </div>
-
-                <!-- Navigation -->
-                <div class="testimonials-nav">
-                    <button class="testimonials-btn" onclick="moveSlider(-1)" aria-label="Previous">
-                        <i class="bi bi-chevron-left"></i>
-                    </button>
-                    <div class="testimonials-dots" id="testimonialDots">
-                        <button class="t-dot active" onclick="goToSlide(0)"></button>
-                        <button class="t-dot" onclick="goToSlide(1)"></button>
-                        <button class="t-dot" onclick="goToSlide(2)"></button>
-                    </div>
-                    <button class="testimonials-btn" onclick="moveSlider(1)" aria-label="Next">
-                        <i class="bi bi-chevron-right"></i>
-                    </button>
-                </div>
+            <div class="references-grid" id="referencesGrid">
+                <noscript>
+                    <p>Reference quotes need JavaScript. Full letters are available on request.</p>
+                </noscript>
             </div>
+            <p class="testimonial-note">Full reference letters available on request.</p>
         </div>
     </section>
 
-    <!-- Testimonial Read More Modal -->
-    <div id="tmOverlay" class="tm-overlay" onclick="if(event.target===this)closeTMModal()">
-        <div class="tm-modal">
+    <!-- Reference full-text dialog -->
+    <div id="tmOverlay" class="tm-overlay">
+        <div class="tm-modal" role="dialog" aria-modal="true" aria-labelledby="tmAuthor">
             <div class="tm-header">
                 <div class="tm-header-info">
                     <strong id="tmAuthor"></strong>
                     <span id="tmCompany"></span>
                 </div>
-                <button class="tm-close" onclick="closeTMModal()"><i class="bi bi-x-lg"></i></button>
+                <button type="button" class="tm-close" data-close-dialog aria-label="Close reference">
+                    <i class="bi bi-x-lg" aria-hidden="true"></i>
+                </button>
             </div>
-            <div class="tm-body">
-                <p id="tmFullText"></p>
-            </div>
+            <div class="tm-body" id="tmBody"></div>
         </div>
     </div>
 
@@ -388,28 +324,71 @@
                 <div class="section-divider"></div>
             </div>
 
+            <!-- TODO(Mariem): the Datamindr "Featured Collaboration" spotlight (with the founder's name) was removed.
+                 Re-add only with the founder's written permission, and describe it as a designed integration, not built. -->
+
             <div class="projects-grid">
-                <article class="project-card">
+                <!-- Project: Atelier 360 -->
+                <article class="project-card project-card-featured">
                     <div class="project-header">
-                        <h3>Beem View — Secure LLM</h3>
-                        <span class="badge badge-production">In Progress</span>
+                        <h3>Atelier 360 — AI fashion platform</h3>
+                        <!-- TODO(Mariem): was "Production". Confirm the platform is live for users before restoring it. -->
+                        <span class="badge badge-production">Built from scratch</span>
                     </div>
 
                     <p class="project-description">
-                        Beem View, a Docker-based on-premise
-                        LLM for secure project data management with automated stakeholder PDF reporting
+                        AI fashion platform for designers, brands and production teams that turns creative inputs into
+                        structured outputs: sketches, virtual try-on, tech packs, style transfer and trend forecasting.
+                        A social-listening data integration for trend forecasting is designed, not built yet.
                     </p>
 
                     <div class="project-impact">
-                        <i class="bi bi-graph-up"></i>
-                        Secure on-premise deployment • Real-time alerting • Multi-level analytics
+                        <i class="bi bi-graph-up" aria-hidden="true"></i>
+                        15+ generative AI features • Usage-based AI billing • Secured AI endpoints
+                    </div>
+
+                    <div class="tech-stack">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">TypeScript</span>
+                        <span class="tech-tag">Convex</span>
+                        <span class="tech-tag">OpenAI API</span>
+                        <span class="tech-tag">Tailwind</span>
+                        <span class="tech-tag">Vitest</span>
+                    </div>
+
+                    <div class="project-links">
+                        <button onclick="openAtelierModal()" class="btn btn-demo">
+                            <i class="bi bi-file-text"></i>
+                            View Case Study
+                        </button>
+                        <a href="#contact" class="btn btn-outline">
+                            <i class="bi bi-envelope"></i>
+                            Request Details
+                        </a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-header">
+                        <h3>Beem View — on-premise AI</h3>
+                        <span class="badge badge-in-progress">In Progress</span>
+                    </div>
+
+                    <p class="project-description">
+                        I architected all of the AI in Beem View: task creation, summaries of mixed-language threads
+                        and daily executive briefs, running on-premise in Docker so project data stays in-house.
+                    </p>
+
+                    <div class="project-impact">
+                        <i class="bi bi-graph-up" aria-hidden="true"></i>
+                        On-premise in Docker • Mixed-language summaries • Daily executive briefs
                     </div>
 
                     <div class="tech-stack">
                         <span class="tech-tag">Python</span>
                         <span class="tech-tag">Docker</span>
-                        <span class="tech-tag">LLM (On-Premise)</span>
-                        <span class="tech-tag">PDF Generation</span>
+                        <span class="tech-tag">On-premise LLM</span>
+                        <span class="tech-tag">NLP</span>
                     </div>
 
                     <div class="project-links">
@@ -419,21 +398,25 @@
                         </a>
                     </div>
                 </article>
+
                 <!-- Project 1: BridgSign -->
                 <article class="project-card">
                     <div class="project-header">
-                        <h3>BridgSign - Sign Language AI</h3>
-                        <span class="badge badge-startup">Startup</span>
+                        <h3>BridgSign — sign-language avatar</h3>
+                        <span class="badge badge-startup">Tradrly</span>
                     </div>
 
                     <p class="project-description">
-                        End-to-end sign language translation system converting video/text/audio into animated sign
-                        language avatars with facial expressions. Supporting Tunisian & French Sign Language.
+                        Text, speech or video in Tunisian Arabic, Arabic, French or English becomes an animated
+                        sign-language avatar with hand, finger and facial movement, built from 1000+ expert-recorded
+                        videos.
+                        <!-- TODO(Mariem): the old card said "Supporting Tunisian & French Sign Language"; Bridgsign.html says
+                             3 sign languages (LST, French SL, English SL). Confirm which sign languages are supported. -->
                     </p>
 
                     <div class="project-impact">
-                        <i class="bi bi-graph-up"></i>
-                        1000+ sign dataset • 30 FPS real-time
+                        <i class="bi bi-graph-up" aria-hidden="true"></i>
+                        1000+ expert-recorded videos • 30 FPS • 4 input languages
                     </div>
 
                     <div class="tech-stack">
@@ -464,18 +447,20 @@
                 <!-- Project 2: meddevo -->
                 <article class="project-card">
                     <div class="project-header">
-                        <h3>meddevo AI Copilot</h3>
-                        <span class="badge badge-production">Production</span>
+                        <h3>meddevo regulatory copilot</h3>
+                        <span class="badge badge-production">Tested with early clients</span>
                     </div>
 
                     <p class="project-description">
-                        AI-powered regulatory compliance copilot for medical device documentation. RAG system with GPT-4
-                        and EU MDR knowledge bases.
+                        The company's first AI product: a copilot that drafts EU MDR regulatory documents for medical
+                        devices, built with senior engineers and the head of regulatory affairs. RAG with GPT-4 and
+                        OpenAI Assistants.
                     </p>
 
                     <div class="project-impact">
-                        <i class="bi bi-graph-up"></i>
-                        60% time reduction • 50% accuracy boost • 85% code coverage
+                        <i class="bi bi-graph-up" aria-hidden="true"></i>
+                        60% less documentation time • 50% better accuracy • 85% test coverage
+                        <!-- TODO(Mariem): confirm 60% and 50% -->
                     </div>
 
                     <div class="tech-stack">
@@ -591,13 +576,42 @@
 
                 <div class="skill-category">
                     <div class="skill-icon">
+                        <i class="bi bi-globe2"></i>
+                    </div>
+                    <h3>Collaboration</h3>
+                    <ul class="skill-list">
+                        <li>Remote work with international cross-functional teams</li>
+                        <li>Cross-cultural collaboration: Egypt, Saudi Arabia, Germany, Tunisia, UAE</li>
+                        <!-- TODO(Mariem): confirm Egypt and UAE; the brief's facts name Saudi Arabia, Germany, Tunisia,
+                             Morocco (fashion designer) and Dubai (AI event). -->
+                        <li>Async communication &amp; stakeholder alignment across time zones</li>
+                        <li>AI advisory &amp; technical mentorship (interns, engineering teams)</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category">
+                    <div class="skill-icon">
                         <i class="bi bi-translate"></i>
                     </div>
                     <h3>Languages</h3>
                     <ul class="skill-list">
-                        <li>English (C1 - Advanced)</li>
-                        <li>French (C1 - Advanced)</li>
-                        <li>Arabic (Native)</li>
+                        <li>Arabic (native)</li>
+                        <li>English (C1)</li>
+                        <li>French (C1)</li>
+                        <li>Spanish (A2)</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category">
+                    <div class="skill-icon">
+                        <i class="bi bi-check2-square" aria-hidden="true"></i>
+                    </div>
+                    <h3>Testing</h3>
+                    <ul class="skill-list">
+                        <li>End-to-end testing of every product before release</li>
+                        <li>Regression testing</li>
+                        <li>Vitest</li>
+                        <li>Pytest</li>
                     </ul>
                 </div>
             </div>
@@ -610,27 +624,18 @@
             <div class="section-header">
                 <h2>Let's Connect</h2>
                 <div class="section-divider"></div>
-                <p class="section-subtitle">Available for remote/hybrid roles</p>
+                <p class="section-subtitle">Open to roles in Europe and the UAE, with relocation</p>
             </div>
 
             <div class="contact-grid">
-                <a href="mailto:mariem.aissa@ensi-uma.tn" class="contact-card">
+                <!-- TODO(Mariem): personal email (href and visible value) -->
+                <a href="mailto:TODO-personal-email" class="contact-card">
                     <div class="contact-icon">
-                        <i class="bi bi-envelope"></i>
+                        <i class="bi bi-envelope" aria-hidden="true"></i>
                     </div>
                     <div class="contact-details">
                         <span class="contact-label">Email</span>
-                        <span class="contact-value">mariem.aissa@ensi-uma.tn</span>
-                    </div>
-                </a>
-
-                <a href="tel:+21650828084" class="contact-card">
-                    <div class="contact-icon">
-                        <i class="bi bi-telephone"></i>
-                    </div>
-                    <div class="contact-details">
-                        <span class="contact-label">Phone</span>
-                        <span class="contact-value">+216 50 828 084</span>
+                        <span class="contact-value">TODO-personal-email</span>
                     </div>
                 </a>
 
@@ -657,7 +662,7 @@
             </div>
 
             <div class="contact-cta">
-                <a href="mailto:mariem.aissa@ensi-uma.tn" class="btn btn-large btn-primary">
+                <a href="mailto:TODO-personal-email" class="btn btn-large btn-primary">
                     <i class="bi bi-envelope"></i>
                     Get In Touch
                 </a>
@@ -667,15 +672,15 @@
 
 
     <!-- ===== BRIDGSIGN DEMO MODAL ===== -->
-    <div id="bridgSignModal" class="bs-modal-overlay" onclick="handleBSOverlayClick(event)">
-        <div class="bs-modal">
+    <div id="bridgSignModal" class="bs-modal-overlay">
+        <div class="bs-modal" role="dialog" aria-modal="true" aria-labelledby="bridgSignModalTitle">
             <div class="bs-modal-header">
                 <div class="bs-modal-title">
                     <div class="bs-logo-badge">
-                        <i class="bi bi-hand-index-thumb"></i>
+                        <i class="bi bi-hand-index-thumb" aria-hidden="true"></i>
                     </div>
                     <div>
-                        <h2>BridgSign — Live Demos</h2>
+                        <h2 id="bridgSignModalTitle">BridgSign — Live Demos</h2>
                         <p>Sign language AI system in action</p>
                     </div>
                 </div>
@@ -708,8 +713,9 @@
                         <p>A walkthrough of the BridgSign platform, avatar experience, and sign translation flow.</p>
                     </div>
                     <div class="bs-video-wrapper">
-                        <video controls preload="metadata" class="bs-video" muted>
-                            <source src="videos/first pres.mp4" type="video/mp4">
+                        <video controls preload="none" class="bs-video" muted playsinline width="1280" height="720"
+                            poster="images/posters/bridgsign-presentation.webp" aria-label="Walkthrough of the BridgSign web platform and the signing avatar">
+                            <source src="videos/bridgsign-presentation.mp4" type="video/mp4">
                             Your browser does not support the video tag.
                         </video>
                     </div>
@@ -722,8 +728,9 @@
                             facial blendshapes.</p>
                     </div>
                     <div class="bs-video-wrapper">
-                        <video controls preload="metadata" class="bs-video" muted>
-                            <source src="videos/customized.mp4" type="video/mp4">
+                        <video controls preload="none" class="bs-video" muted playsinline width="1280" height="720"
+                            poster="images/posters/sign-customization.webp" aria-label="Single signs from the motion database played on the avatar, with finger rotations and facial expressions">
+                            <source src="videos/sign-customization.mp4" type="video/mp4">
                             Your browser does not support the video tag.
                         </video>
                     </div>
@@ -732,12 +739,13 @@
                 <div class="bs-panel" id="bs-panel-text2sign">
                     <div class="bs-panel-intro">
                         <h3>Text to Sign Language</h3>
-                        <p>Input text is transformed into fluent sign animation through your NLP and motion pipeline.
+                        <p>Input text is transformed into fluent sign animation through my NLP and motion pipeline.
                         </p>
                     </div>
                     <div class="bs-video-wrapper">
-                        <video controls preload="metadata" class="bs-video" muted>
-                            <source src="videos/text to sign.mp4" type="video/mp4">
+                        <video controls preload="none" class="bs-video" muted playsinline width="1280" height="720"
+                            poster="images/posters/text-to-sign.webp" aria-label="Typed text turned into a signed sentence by the avatar">
+                            <source src="videos/text-to-sign.mp4" type="video/mp4">
                             Your browser does not support the video tag.
                         </video>
                     </div>
@@ -750,10 +758,175 @@
                             animation.</p>
                     </div>
                     <div class="bs-video-wrapper">
-                        <video controls preload="metadata" class="bs-video" muted>
-                            <source src="videos/video to sign.mp4" type="video/mp4">
+                        <video controls preload="none" class="bs-video" muted playsinline width="1280" height="720"
+                            poster="images/posters/video-to-sign.webp" aria-label="Speech from a video transcribed and turned into sign-language animation">
+                            <source src="videos/video-to-sign.mp4" type="video/mp4">
                             Your browser does not support the video tag.
                         </video>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ===== ATELIER360 CASE STUDY MODAL ===== -->
+    <div id="atelierModal" class="bs-modal-overlay">
+        <div class="bs-modal at-modal" role="dialog" aria-modal="true" aria-labelledby="atelierModalTitle">
+            <div class="bs-modal-header">
+                <div class="bs-modal-title">
+                    <div class="bs-logo-badge">
+                        <i class="bi bi-scissors"></i>
+                    </div>
+                    <div>
+                        <h2 id="atelierModalTitle">Atelier 360 — AI fashion platform</h2>
+                        <p>AI product engineering for production-ready fashion workflows</p>
+                    </div>
+                </div>
+                <button class="bs-close" onclick="closeAtelierModal()" aria-label="Close">
+                    <i class="bi bi-x-lg"></i>
+                </button>
+            </div>
+            <div class="bs-tabs">
+                <button class="bs-tab active" onclick="switchAtelierTab('overview', this)">
+                    <i class="bi bi-lightbulb"></i>
+                    <span>Case Study</span>
+                </button>
+                <button class="bs-tab" onclick="switchAtelierTab('features', this)">
+                    <i class="bi bi-stars"></i>
+                    <span>AI Features</span>
+                </button>
+                <button class="bs-tab" onclick="switchAtelierTab('stack', this)">
+                    <i class="bi bi-layers"></i>
+                    <span>Tech Stack</span>
+                </button>
+            </div>
+            <div class="bs-modal-body">
+                <div class="bs-panel active" id="at-panel-overview">
+                    <div class="at-case-block">
+                        <h4>Problem</h4>
+                        <p>Fashion teams need faster product development, but AI outputs must be production-usable,
+                            structured, and cost-controlled.</p>
+                    </div>
+                    <div class="at-case-block">
+                        <h4>Solution</h4>
+                        <p>Built AI workflows that convert creative inputs into actionable fashion data: sketches, tech
+                            packs, trend insights, recommendations, and production specs — all editable, traceable, and
+                            connected to real PLM records.</p>
+                    </div>
+                    <div class="at-case-block">
+                        <h4>My Role</h4>
+                        <p>Full-stack AI product engineer working across frontend UX, Convex backend actions, AI
+                            prompts, streaming responses, output validation, and persistence.</p>
+                    </div>
+                    <div class="at-case-block at-architecture">
+                        <h4>AI Architecture</h4>
+                        <div class="at-flow">
+                            <span>Prompt inputs</span>
+                            <i class="bi bi-arrow-right"></i>
+                            <span>AI action</span>
+                            <i class="bi bi-arrow-right"></i>
+                            <span>Streaming response</span>
+                            <i class="bi bi-arrow-right"></i>
+                            <span>Structured parsing</span>
+                            <i class="bi bi-arrow-right"></i>
+                            <span>Validation</span>
+                            <i class="bi bi-arrow-right"></i>
+                            <span>Saved production record</span>
+                            <i class="bi bi-arrow-right"></i>
+                            <span>Visual / export workflow</span>
+                        </div>
+                    </div>
+                    <div class="at-case-block at-outcome">
+                        <h4>Outcome</h4>
+                        <p>Reduced manual drafting effort for creative and technical teams while keeping outputs
+                            editable, traceable, and connected to real PLM records.</p>
+                    </div>
+                </div>
+
+                <div class="bs-panel" id="at-panel-features">
+                    <p class="at-features-intro">AI feature groups shipped across the full fashion product lifecycle —
+                        from ideation and creative generation through production tracking and governance.</p>
+                    <div class="at-feature-grid">
+                        <div class="at-feature-item">
+                            <h4><i class="bi bi-palette"></i> AI Fashion Studio</h4>
+                            <p>AI sketch generation, design ideation, prompt-based fashion concepts, and creative image
+                                workflows.</p>
+                        </div>
+                        <div class="at-feature-item">
+                            <h4><i class="bi bi-image"></i> Image to Sketch</h4>
+                            <p>Transforms uploaded fashion/product images into sketch-style outputs for design and
+                                product development.</p>
+                        </div>
+                        <div class="at-feature-item">
+                            <h4><i class="bi bi-file-earmark-ruled"></i> AI Tech Pack Generator</h4>
+                            <p>Generates structured manufacturing specs from a brief: BOM, measurements, construction,
+                                stitching, quality notes, labels, packing, care, and production guidance.</p>
+                        </div>
+                        <div class="at-feature-item">
+                            <h4><i class="bi bi-layout-text-window"></i> Visual Tech Pack Sheets</h4>
+                            <p>Generates visual spec sheets from saved tech-pack data, sketches, measurements, materials,
+                                and construction notes.</p>
+                        </div>
+                        <div class="at-feature-item at-feature-highlight">
+                            <h4><i class="bi bi-graph-up-arrow" aria-hidden="true"></i> Trend forecasting</h4>
+                            <p>AI trend analysis across fashion categories, collections and fabrics. I also designed a
+                                social-listening data integration with four routes (scheduled export, webhook, REST API,
+                                read-only access); it is designed, not built yet.</p>
+                        </div>
+                        <div class="at-feature-item">
+                            <h4><i class="bi bi-lightning"></i> AI Recommendations</h4>
+                            <p>Smart recommendations for collections, tech packs, suppliers, samples, production risks,
+                                and product decisions.</p>
+                        </div>
+                        <div class="at-feature-item">
+                            <h4><i class="bi bi-sliders"></i> AI Collection Optimizer</h4>
+                            <p>Analyzes collection balance, pricing, assortment gaps, and product strategy.</p>
+                        </div>
+                        <div class="at-feature-item">
+                            <h4><i class="bi bi-grid-3x3"></i> AI Textile Pattern Generation</h4>
+                            <p>Generates print/pattern concepts and textile directions for fashion products.</p>
+                        </div>
+                        <div class="at-feature-item">
+                            <h4><i class="bi bi-book"></i> Brand DNA / Knowledge Base</h4>
+                            <p>Stores brand memory, style rules, prompt structures, and knowledge-base context for more
+                                consistent AI output.</p>
+                        </div>
+                        <div class="at-feature-item">
+                            <h4><i class="bi bi-shield-check"></i> AI Governance System</h4>
+                            <p>Credit wallet, usage analytics, department allocations, task queues, model routing, engine
+                                registry, prompt library, cost monitoring, and credit alerts.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bs-panel" id="at-panel-stack">
+                    <div class="at-case-block">
+                        <h4>Platform Scope</h4>
+                        <p>Atelier 360 is an AI fashion platform for designers, brands, and production
+                            teams. The platform supports the full product lifecycle: brand ideation, AI creative
+                            generation, collection planning, sketch workflows, technical pack creation, materials,
+                            samples, production tracking, analytics, and AI governance.</p>
+                    </div>
+                    <div class="at-case-block">
+                        <h4>Technical Stack</h4>
+                        <div class="tech-stack at-stack-tags">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">TypeScript</span>
+                            <span class="tech-tag">Vite</span>
+                            <span class="tech-tag">Tailwind</span>
+                            <span class="tech-tag">Convex</span>
+                            <span class="tech-tag">OpenAI APIs</span>
+                            <span class="tech-tag">Structured JSON</span>
+                            <span class="tech-tag">Streaming AI UX</span>
+                            <span class="tech-tag">Model Routing</span>
+                            <span class="tech-tag">AI Task Queues</span>
+                            <span class="tech-tag">Credit Accounting</span>
+                            <span class="tech-tag">Schema Validation</span>
+                            <span class="tech-tag">Prompt Engineering</span>
+                            <span class="tech-tag">Image Generation</span>
+                            <span class="tech-tag">Production Data Persistence</span>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -764,8 +937,7 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p>© 2026 Mariem Aissa • AI Engineer</p>
-            <p class="footer-tagline">Built with ❤️ in Tunisia</p>
+            <p>© <span id="footerYear">2026</span> Mariem Aissa · AI Engineer</p>
         </div>
     </footer>
 

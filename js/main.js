@@ -1,38 +1,13 @@
 // ===== PORTFOLIO UI =====
 
-let currentSlide = 0;
+const FOCUSABLE = 'a[href], button:not([disabled]), input, select, textarea, video[controls], [tabindex]:not([tabindex="-1"])';
 
-const testimonials = [
-
-    {
-        author: "Michael Kania, CEO",
-        company: "dytab GmbH (Germany) • November 2024",
-        text: `Ms. Aissa was always an extremely motivated employee. She approached difficult tasks with great enthusiasm and always found sensible and practicable solutions. She was extremely reliable and her working style was always characterized by very careful planning and a systematic approach. Even when the workload was very high, Ms. Aissa proved to be a resilient employee and went above and beyond the call of duty.`
-    },
-    {
-        author: "Michael Kania, CEO",
-        company: "dytab GmbH (Germany) • November 2024",
-        text: `Frau Aissa war eine stets äußerst motivierte Mitarbeiterin (Praktikantin). Schwierige Aufgaben ging sie mit großem Elan an und fand dabei immer sinnvolle und praktikable Lösungen. Sie war äußerst zuverlässig, und ihr Arbeitsstil war stets geprägt durch sehr sorgfältige Planung und Systematik. Auch bei sehr hohem Arbeitsanfall erwies sich Frau Aissa als belastbare Mitarbeiterin und ging überlegt, ruhig und zielorientiert vor. Ihre Arbeitsergebnisse waren, auch bei wechselnden Anforderungen und unter sehr schwierigen Bedingungen, stets von sehr guter Qualität. Frau Aissa hat unsere Erwartungen stets in jeder Hinsicht erfüllt. Wir waren mit ihren Leistungen jederzeit äußerst zufrieden. Gegenüber Vorgesetzten und Mitarbeitern verhielt Frau Aissa sich stets vorbildlich. Sie trug zu einer hervorragenden und effizienten Teamarbeit bei. Wir schätzen ihre Leistungen sehr und wünschen ihr für die berufliche und persönliche Zukunft viel Erfolg.`
-    }, {
-        author: "Salah Sammari, CEO",
-        company: "Tradrly (Tunisia) • February 2026",
-        text: `Ms. Mariem Aissa has worked with us at Tradrly as a Data Scientist for a period of 10 months.
-During this time, she demonstrated strong technical skills, professionalism, and a high level of commitment to her work.
-She has been involved in developing data-driven solutions, working with machine learning models, and contributing to various projects that required analytical thinking and problem-solving abilities.
-Her capacity to quickly understand complex concepts and transform them into practical solutions has been highly valuable to our team.
-In addition to her technical expertise, Ms. Mariem Aissa is a reliable and collaborative team member.
-She communicates effectively, adapts well to challenges, and consistently meets deadlines.
-Based on her performance and dedication, I strongly recommend Ms. Mariem Aissa for any opportunity in the field of Data Science.
-I am confident that she will be a valuable asset to any organization.`
-    },
-];
-
+// ----- Theme -----
 function applyTheme(theme) {
-    const root = document.documentElement;
     const sunIcon = document.getElementById('sunIcon');
     const moonIcon = document.getElementById('moonIcon');
 
-    root.setAttribute('data-theme', theme);
+    document.documentElement.setAttribute('data-theme', theme);
     localStorage.setItem('theme', theme);
 
     if (sunIcon) sunIcon.style.display = theme === 'dark' ? 'none' : 'block';
@@ -40,104 +15,212 @@ function applyTheme(theme) {
 }
 
 function initTheme() {
+    applyTheme(localStorage.getItem('theme') || 'light');
     const themeToggle = document.getElementById('themeToggle');
-    const savedTheme = localStorage.getItem('theme') || 'light';
-    applyTheme(savedTheme);
-
     if (!themeToggle) return;
     themeToggle.addEventListener('click', () => {
-        const currentTheme = document.documentElement.getAttribute('data-theme') || 'light';
-        applyTheme(currentTheme === 'dark' ? 'light' : 'dark');
+        const current = document.documentElement.getAttribute('data-theme') || 'light';
+        applyTheme(current === 'dark' ? 'light' : 'dark');
     });
 }
 
-function openTestimonialModal(index) {
-    const item = testimonials[index];
-    const overlay = document.getElementById('tmOverlay');
-    const author = document.getElementById('tmAuthor');
-    const company = document.getElementById('tmCompany');
-    const fullText = document.getElementById('tmFullText');
+// ----- Dialogs: focus moves in, Tab stays inside, Escape closes, focus returns -----
+let openDialogEl = null;
+let lastFocused = null;
 
-    if (!item || !overlay || !author || !company || !fullText) return;
-
-    author.textContent = item.author;
-    company.textContent = item.company;
-    fullText.textContent = item.text;
+function openDialog(overlay) {
+    if (!overlay) return;
+    if (openDialogEl) closeDialog();
+    lastFocused = document.activeElement;
+    openDialogEl = overlay;
     overlay.classList.add('active');
     document.body.style.overflow = 'hidden';
+    const first = overlay.querySelector(FOCUSABLE);
+    if (first) first.focus();
 }
 
-function closeTMModal() {
-    const overlay = document.getElementById('tmOverlay');
+function closeDialog() {
+    const overlay = openDialogEl;
     if (!overlay) return;
     overlay.classList.remove('active');
+    overlay.querySelectorAll('video').forEach(video => video.pause());
     document.body.style.overflow = '';
+    openDialogEl = null;
+    if (lastFocused && typeof lastFocused.focus === 'function') lastFocused.focus();
 }
 
-function goToSlide(index) {
-    const track = document.getElementById('testimonialsTrack');
-    const dots = document.querySelectorAll('.t-dot');
-    const slides = document.querySelectorAll('#testimonialsTrack .testimonial-card');
+function initDialogs() {
+    document.addEventListener('keydown', (event) => {
+        if (!openDialogEl) return;
+        if (event.key === 'Escape') {
+            closeDialog();
+            return;
+        }
+        if (event.key !== 'Tab') return;
+        const items = [...openDialogEl.querySelectorAll(FOCUSABLE)].filter(el => el.offsetParent !== null);
+        if (!items.length) return;
+        const first = items[0];
+        const last = items[items.length - 1];
+        if (event.shiftKey && document.activeElement === first) {
+            event.preventDefault();
+            last.focus();
+        } else if (!event.shiftKey && document.activeElement === last) {
+            event.preventDefault();
+            first.focus();
+        }
+    });
 
-    if (!track || !slides.length) return;
+    document.querySelectorAll('.tm-overlay, .bs-modal-overlay').forEach(overlay => {
+        overlay.addEventListener('click', (event) => {
+            if (event.target === overlay) closeDialog();
+        });
+    });
 
-    currentSlide = (index + slides.length) % slides.length;
-    track.style.transform = `translateX(-${currentSlide * 100}%)`;
-    dots.forEach((dot, i) => dot.classList.toggle('active', i === currentSlide));
+    document.querySelectorAll('[data-close-dialog]').forEach(btn => btn.addEventListener('click', closeDialog));
 }
 
-function moveSlider(direction) {
-    const slides = document.querySelectorAll('#testimonialsTrack .testimonial-card');
-    if (!slides.length) return;
-    goToSlide(currentSlide + direction);
+// ----- References (data/references.json) -----
+function el(tag, attrs = {}, text) {
+    const node = document.createElement(tag);
+    Object.entries(attrs).forEach(([key, value]) => node.setAttribute(key, value));
+    if (text !== undefined) node.textContent = text;
+    return node;
 }
 
-function openBridgSignModal() {
-    const modal = document.getElementById('bridgSignModal');
+function openReference(ref, langKey) {
+    const version = ref.versions[langKey];
+    const body = document.getElementById('tmBody');
+    document.getElementById('tmAuthor').textContent = `${ref.author}, ${ref.role}`;
+    document.getElementById('tmCompany').textContent = `${ref.company} (${ref.country}) · ${ref.date}`;
+
+    body.replaceChildren();
+    body.setAttribute('lang', version.lang);
+    if (Object.keys(ref.versions).length > 1) {
+        body.appendChild(el('p', { class: 'tm-lang-label' }, version.label));
+    }
+    version.fullText.forEach(paragraph => body.appendChild(el('p', {}, paragraph)));
+
+    openDialog(document.getElementById('tmOverlay'));
+}
+
+function renderReferenceCard(ref) {
+    const langs = Object.keys(ref.versions);
+    let current = ref.defaultLang || langs[0];
+
+    const card = el('article', { class: 'testimonial-card' });
+
+    const logoRow = el('div', { class: 'testimonial-company-logo' });
+    logoRow.appendChild(el('img', {
+        src: ref.logo.src,
+        alt: ref.logo.alt,
+        width: ref.logo.width,
+        height: ref.logo.height,
+        loading: 'lazy',
+        decoding: 'async',
+        class: 'testimonial-logo-img'
+    }));
+    logoRow.appendChild(el('span', { class: 'testimonial-logo-name' }, ref.company));
+    card.appendChild(logoRow);
+
+    const quote = el('blockquote', { class: 'testimonial-excerpt' });
+    card.appendChild(quote);
+
+    const footer = el('div', { class: 'testimonial-footer' });
+    const author = el('div', { class: 'testimonial-author' });
+    author.appendChild(el('strong', {}, `${ref.author}, ${ref.role}`));
+    author.appendChild(el('span', {}, `${ref.company} (${ref.country}) · ${ref.date}`));
+    footer.appendChild(author);
+    card.appendChild(footer);
+
+    const actions = el('div', { class: 'testimonial-actions' });
+    const readMore = el('button', { type: 'button', class: 'testimonial-read-more' }, 'Read full reference');
+    readMore.addEventListener('click', () => openReference(ref, current));
+    actions.appendChild(readMore);
+
+    let toggle = null;
+    if (langs.length > 1) {
+        toggle = el('button', { type: 'button', class: 'testimonial-lang-toggle' });
+        toggle.addEventListener('click', () => {
+            current = langs[(langs.indexOf(current) + 1) % langs.length];
+            update();
+        });
+        actions.appendChild(toggle);
+    }
+    card.appendChild(actions);
+
+    function update() {
+        const version = ref.versions[current];
+        quote.textContent = version.excerpt;
+        quote.setAttribute('lang', version.lang);
+        if (toggle) {
+            const next = ref.versions[langs[(langs.indexOf(current) + 1) % langs.length]];
+            toggle.textContent = next.toggleLabel || `Read the ${next.label}`;
+        }
+    }
+    update();
+
+    // Quotes must match the letters word for word.
+    langs.forEach(key => {
+        const version = ref.versions[key];
+        if (!version.fullText.join(' ').includes(version.excerpt)) {
+            console.warn(`references.json: excerpt for "${ref.id}" (${key}) is not word for word in fullText`);
+        }
+    });
+
+    return card;
+}
+
+async function initReferences() {
+    const grid = document.getElementById('referencesGrid');
+    if (!grid) return;
+    try {
+        const response = await fetch('data/references.json');
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        const data = await response.json();
+        data.references.forEach(ref => grid.appendChild(renderReferenceCard(ref)));
+    } catch (error) {
+        grid.appendChild(el('p', {}, 'References could not be loaded. Full letters are available on request.'));
+    }
+}
+
+// ----- Project modals (called from inline handlers in index.html) -----
+function openBridgSignModal() { openDialog(document.getElementById('bridgSignModal')); }
+function closeBridgSignModal() { closeDialog(); }
+function openAtelierModal() { openDialog(document.getElementById('atelierModal')); }
+function closeAtelierModal() { closeDialog(); }
+function closeTMModal() { closeDialog(); }
+
+function switchTab(modalId, panelPrefix, tab, btn) {
+    const modal = document.getElementById(modalId);
     if (!modal) return;
-    modal.classList.add('active');
-    document.body.style.overflow = 'hidden';
-}
-
-function closeBridgSignModal() {
-    const modal = document.getElementById('bridgSignModal');
-    if (!modal) return;
-    modal.classList.remove('active');
-    document.body.style.overflow = '';
-    document.querySelectorAll('.bs-video').forEach(video => video.pause());
-}
-
-function handleBSOverlayClick(event) {
-    const modal = document.getElementById('bridgSignModal');
-    if (event.target === modal) closeBridgSignModal();
-}
-
-function switchBSTab(tab, btn) {
-    document.querySelectorAll('.bs-video').forEach(video => video.pause());
-    document.querySelectorAll('.bs-tab').forEach(item => item.classList.remove('active'));
-    document.querySelectorAll('.bs-panel').forEach(panel => panel.classList.remove('active'));
-
+    modal.querySelectorAll('video').forEach(video => video.pause());
+    modal.querySelectorAll('.bs-tab').forEach(item => item.classList.remove('active'));
+    modal.querySelectorAll('.bs-panel').forEach(panel => panel.classList.remove('active'));
     if (btn) btn.classList.add('active');
-    const targetPanel = document.getElementById(`bs-panel-${tab}`);
-    if (targetPanel) targetPanel.classList.add('active');
+    const target = document.getElementById(`${panelPrefix}${tab}`);
+    if (target) target.classList.add('active');
 }
 
+function switchBSTab(tab, btn) { switchTab('bridgSignModal', 'bs-panel-', tab, btn); }
+function switchAtelierTab(tab, btn) { switchTab('atelierModal', 'at-panel-', tab, btn); }
+
+// ----- Page behaviour -----
 function initSmoothScrolling() {
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener('click', function (event) {
             const href = this.getAttribute('href');
             if (!href || href === '#') return;
-
             const target = document.querySelector(href);
             if (!target) return;
-
             event.preventDefault();
-            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            target.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
         });
     });
 }
 
 function initAnimations() {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     const observer = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
             if (!entry.isIntersecting) return;
@@ -145,10 +228,7 @@ function initAnimations() {
             entry.target.style.transform = 'translateY(0)';
             observer.unobserve(entry.target);
         });
-    }, {
-        threshold: 0.1,
-        rootMargin: '0px 0px -100px 0px'
-    });
+    }, { threshold: 0.1, rootMargin: '0px 0px -100px 0px' });
 
     document.querySelectorAll('.experience-card, .education-card, .project-card, .skill-category, .contact-card').forEach(card => {
         card.style.opacity = '0';
@@ -158,40 +238,24 @@ function initAnimations() {
     });
 }
 
-function initContactCards() {
-    document.querySelectorAll('.contact-card').forEach(card => {
-        card.addEventListener('click', function (event) {
-            const href = this.getAttribute('href');
-            if (!href) return;
-            if (href.startsWith('tel:') || href.startsWith('mailto:') || href.startsWith('/cdn-cgi/')) return;
-            event.preventDefault();
-            window.open(href, '_blank', 'noopener');
-        });
-    });
-}
-
-function initKeyboardShortcuts() {
-    document.addEventListener('keydown', (event) => {
-        if (event.key !== 'Escape') return;
-        closeTMModal();
-        closeBridgSignModal();
-    });
+function initFooterYear() {
+    const year = document.getElementById('footerYear');
+    if (year) year.textContent = String(new Date().getFullYear());
 }
 
 document.addEventListener('DOMContentLoaded', () => {
     initTheme();
+    initDialogs();
     initSmoothScrolling();
     initAnimations();
-    initContactCards();
-    goToSlide(0);
-    initKeyboardShortcuts();
+    initFooterYear();
+    initReferences();
 });
 
-window.openTestimonialModal = openTestimonialModal;
-window.closeTMModal = closeTMModal;
-window.goToSlide = goToSlide;
-window.moveSlider = moveSlider;
 window.openBridgSignModal = openBridgSignModal;
 window.closeBridgSignModal = closeBridgSignModal;
-window.handleBSOverlayClick = handleBSOverlayClick;
+window.openAtelierModal = openAtelierModal;
+window.closeAtelierModal = closeAtelierModal;
+window.closeTMModal = closeTMModal;
 window.switchBSTab = switchBSTab;
+window.switchAtelierTab = switchAtelierTab;
