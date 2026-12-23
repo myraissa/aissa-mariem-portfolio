@@ -1,0 +1,98 @@
+{
+  "_note": "Quotes are word for word from the signed letters. dytab issued the letter in German (original) and in English (their own, shorter English version). Personal data (date of birth, addresses) is left out. An excerpt can be several passages; the site joins them with an ellipsis.",
+  "references": [
+    {
+      "id": "tradrly",
+      "author": "Salah Sammari",
+      "role": "CEO & Founder",
+      "company": "Tradrly",
+      "country": "Tunisia",
+      "date": "March 2026",
+      "logo": {
+        "src": "images/logos/tradrly.webp",
+        "alt": "Tradrly logo",
+        "width": 64,
+        "height": 64
+      },
+      "defaultLang": "en",
+      "versions": {
+        "en": {
+          "lang": "en",
+          "label": "English",
+          "excerpt": [
+            "Her capacity to quickly understand complex concepts and transform them into practical solutions has been highly valuable to our team.",
+            "She communicates effectively, adapts well to challenges, and consistently meets deadlines."
+          ],
+          "fullText": [
+            "I am pleased to write this recommendation letter in support of Ms. Mariem Aissa.",
+            "Ms. Mariem Aissa has worked with us at Tradrly as a Data Scientist for a period of 10 months. During this time, she demonstrated strong technical skills, professionalism, and a high level of commitment to her work.",
+            "She has been involved in developing data-driven solutions, working with machine learning models, and contributing to various projects that required analytical thinking and problem-solving abilities. Her capacity to quickly understand complex concepts and transform them into practical solutions has been highly valuable to our team.",
+            "In addition to her technical expertise, Ms. Mariem Aissa is a reliable and collaborative team member. She communicates effectively, adapts well to challenges, and consistently meets deadlines.",
+            "Based on her performance and dedication, I strongly recommend Ms. Mariem Aissa for any opportunity in the field of Data Science. I am confident that she will be a valuable asset to any organization."
+          ]
+        }
+      }
+    },
+    {
+      "id": "dytab",
+      "author": "Michael Kania",
+      "role": "CEO",
+      "company": "meddevo / dytab GmbH",
+      "country": "Germany",
+      "date": "November 2024",
+      "logo": {
+        "src": "images/logos/meddevo.webp",
+        "alt": "meddevo logo",
+        "width": 64,
+        "height": 64
+      },
+      "defaultLang": "en",
+      "versions": {
+        "en": {
+          "lang": "en",
+          "label": "English version (issued by dytab)",
+          "toggleLabel": "Read the English version",
+          "excerpt": [
+            "She approached difficult tasks with great enthusiasm and always found sensible and practicable solutions.",
+            "Ms. Aissa proved to be a resilient employee and went above and beyond the call of duty."
+          ],
+          "fullText": [
+            "As part of her role, Ms. Aissa took on the following tasks in particular:",
+            "• Development of an AI tool to support our customers in creating documents required for regulatory purposes using OpenAI",
+            "• Prompt engineering to optimize the AI results for the customers",
+            "• Implementation of retrieval augmented generation with OpenAI",
+            "• Integration of additional data entries into the AI system for better responses",
+            "• Integration of Server-Sent Events for real-time communication and streaming AI-generated responses to users.",
+            "• Implementation of assistants with OpenAI",
+            "• Sharing her knowledge of AI systems with employees",
+            "Ms. Aissa was always an extremely motivated employee (intern). She approached difficult tasks with great enthusiasm and always found sensible and practicable solutions.",
+            "She was extremely reliable and her working style was always characterized by very careful planning and a systematic approach. Even when the workload was very high, Ms. Aissa proved to be a resilient employee and went above and beyond the call of duty."
+          ]
+        },
+        "de": {
+          "lang": "de",
+          "label": "German original",
+          "toggleLabel": "Read the German original",
+          "excerpt": [
+            "Schwierige Aufgaben ging sie mit großem Elan an und fand dabei immer sinnvolle und praktikable Lösungen.",
+            "Wir waren mit ihren Leistungen jederzeit äußerst zufrieden."
+          ],
+          "fullText": [
+            "Im Rahmen Ihrer Tätigkeit übernahm Frau Aissa insbesondere folgende Aufgaben:",
+            "• Entwicklung eines KI-Tools zur Unterstützung unserer Kunden bei der Erstellung von Dokumenten, die für regulatorische Zwecke erforderlich sind, unter Verwendung von OpenAI",
+            "• Prompt-Engineering zur Optimierung der KI-Ergebnisse für die Kunden",
+            "• Implementierung von Retrieval Augmented Generation mit OpenAI",
+            "• Integration von zusätzlichen Dateneingaben in das KI-System für bessere Antworten",
+            "• Integration von Server-Sent Events für Echtzeit-Kommunikation und Streaming von KI-generierten Antworten an die Nutzer.",
+            "• Implementierung von Assistenten mit OpenAI",
+            "• Weitergabe ihres Wissens über KI-Systeme an Mitarbeiter",
+            "Frau Aissa war eine stets äußerst motivierte Mitarbeiterin (Praktikantin). Schwierige Aufgaben ging sie mit großem Elan an und fand dabei immer sinnvolle und praktikable Lösungen.",
+            "Sie war äußerst zuverlässig, und ihr Arbeitsstil war stets geprägt durch sehr sorgfältige Planung und Systematik. Auch bei sehr hohem Arbeitsanfall erwies sich Frau Aissa als belastbare Mitarbeiterin und ging überlegt, ruhig und zielorientiert vor.",
+            "Ihre Arbeitsergebnisse waren, auch bei wechselnden Anforderungen und unter sehr schwierigen Bedingungen, stets von sehr guter Qualität. Frau Aissa hat unsere Erwartungen stets in jeder Hinsicht erfüllt. Wir waren mit ihren Leistungen jederzeit äußerst zufrieden. Gegenüber Vorgesetzten und Mitarbeitern verhielt Frau Aissa sich stets vorbildlich. Sie trug zu einer hervorragenden und effizienten Teamarbeit bei.",
+            "Frau Aissa hat ihr Praktikum in unserem Unternehmen zum 27.11.2024 erfolgreich beendet. Wir schätzen ihre Leistungen sehr und wünschen ihr für die berufliche und persönliche Zukunft viel Erfolg."
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,775 +1,323 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mariem Aissa - AI Engineer</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mariem Aissa · AI Engineer</title>
+    <meta name="description"
+        content="Mariem Aissa, AI Engineer. I build AI products people use, from the prompt to the interface, and test them before they ship. Open to relocation in the EU and the UAE.">
+    <link rel="canonical" href="https://myraissa.github.io/aissa-mariem-portfolio/">
+    <meta name="theme-color" content="#fafaf7" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0c0e11" media="(prefers-color-scheme: dark)">
+
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Mariem Aissa · AI Engineer">
+    <meta property="og:description"
+        content="I build AI products people use, from the prompt to the interface, and test them before they ship.">
+    <meta property="og:url" content="https://myraissa.github.io/aissa-mariem-portfolio/">
+    <meta property="og:image" content="https://myraissa.github.io/aissa-mariem-portfolio/images/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Mariem Aissa, AI Engineer">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Mariem Aissa · AI Engineer">
+    <meta name="twitter:description"
+        content="I build AI products people use, from the prompt to the interface, and test them before they ship.">
+    <meta name="twitter:image" content="https://myraissa.github.io/aissa-mariem-portfolio/images/og-image.png">
+
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="favicon.png" type="image/png" sizes="64x64">
+
+    <script>
+        (function () {
+            var t = null;
+            try { t = localStorage.getItem('theme'); } catch (e) { }
+            if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            document.documentElement.setAttribute('data-theme', t);
+        })();
+    </script>
+
+    <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/site.css">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Mariem Aissa",
+        "jobTitle": "AI Engineer",
+        "url": "https://myraissa.github.io/aissa-mariem-portfolio/",
+        "knowsLanguage": ["ar", "en", "fr", "es"],
+        "sameAs": [
+            "https://linkedin.com/in/mariem-aissa-b16244222",
+            "https://github.com/myraissa"
+        ]
+    }
+    </script>
 </head>
 
 <body>
-    <!-- Theme Toggle -->
-    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
-        <svg id="sunIcon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
-        </svg>
-        <svg id="moonIcon" style="display: none;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
-        </svg>
-    </button>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-    <!-- Hero Section -->
-    <header class="hero">
-        <div class="hero-background"></div>
-        <div class="hero-overlay"></div>
-        <div class="hero-dots"></div>
+    <!-- Shared SVG icons -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+        <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14M13 6l6 6-6 6" />
+        </symbol>
+        <symbol id="i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 4v12M6 11l6 6 6-6M5 20h14" />
+        </symbol>
+        <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+        </symbol>
+        <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" />
+        </symbol>
+        <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+        </symbol>
+        <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round">
+            <path d="M6 6l12 12M18 6 6 18" />
+        </symbol>
+    </svg>
 
-        <div class="container hero-content">
-            <h1 class="hero-title animate-gradient-text">Mariem Aissa</h1>
-            <p class="hero-tagline">AI Engineer</p>
-
-            <p class="hero-headline">
-                With experience building production AI systems, ML pipelines, and full-stack apps,
-                I focus on <strong>shipping reliable AI products</strong> — from idea to deployment.
-            </p>
-
-            <div class="hero-pills">
-                <a class="pill" href="mailto:mariem.aissa@ensi-uma.tn">
-                    <i class="bi bi-envelope"></i>
-
-                    <span>mariem.aissa@ensi-uma.tn</span>
-                </a>
-                <a class="pill" href="tel:+21650828084">
-                    <i class="bi bi-telephone"></i>
-                    <span>+216 50 828 084</span>
-                </a>
-                <a class="pill" href="https://linkedin.com/in/mariem-aissa-b16244222" target="_blank" rel="noopener">
-                    <i class="bi bi-linkedin"></i>
-                    <span>LinkedIn</span>
-                </a>
-                <a class="pill" href="https://github.com/myraissa" target="_blank" rel="noopener">
-                    <i class="bi bi-github"></i>
-                    <span>GitHub</span>
-                </a>
-            </div>
-
-            <div class="hero-cta">
-                <a class="cta-button" href="#experience">
-                    <span>More About Me</span>
-                    <i class="bi bi-chevron-down"></i>
-                </a>
-            </div>
-
-            <div class="scroll-hint" aria-hidden="true">
-                <span class="scroll-indicator"></span>
+    <header class="nav">
+        <div class="container">
+            <a class="nav-brand" href="#top"><span class="nav-mark mono" aria-hidden="true">MA</span>Mariem Aissa</a>
+            <nav aria-label="Main">
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#work">Work</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#references">References</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <button type="button" class="icon-btn" data-theme-toggle aria-label="Switch theme">
+                    <svg class="theme-icon-light" aria-hidden="true"><use href="#i-moon" /></svg>
+                    <svg class="theme-icon-dark" aria-hidden="true"><use href="#i-sun" /></svg>
+                </button>
+                <button type="button" class="icon-btn menu-btn" data-menu-toggle aria-controls="navLinks"
+                    aria-expanded="false" aria-label="Menu">
+                    <svg aria-hidden="true"><use href="#i-menu" /></svg>
+                </button>
             </div>
         </div>
     </header>
 
-    <!-- Experience Section -->
-    <section id="experience" class="section">
-        <div class="container">
-            <div class="section-header">
-                <h2>Experience</h2>
-                <div class="section-divider"></div>
-            </div>
-
-            <div class="experience-grid">
-                <article class="experience-card">
-                    <div class="exp-header">
-                        <div class="exp-title-group">
-                            <h3 class="exp-title">AI Engineer (LLM Systems)</h3>
-                            <p class="exp-company">DAL Digital</p>
-                        </div>
-                        <div class="exp-meta">
-                            <span class="exp-period">Mar 2026 – Present</span>
-                            <span class="exp-location">Saudi Arabia (Remote)</span>
-                        </div>
-                    </div>
-
-                    <ul class="exp-highlights">
-                        <li>Building Beem View Docker-based on-premise LLM system for secure,
-                            privacy-preserving project data management; eliminates sensitive data exposure across
-                            task, project, and sub-company levels.</li>
-                        <li>Designed multi-level data pipeline: task-level summarisation, translation &amp; topic
-                            clustering through to sub-company historical performance analytics.</li>
-                        <li>Engineered automated PDF report generation for investor &amp; stakeholder reporting
-                            (budget overviews, employee directories, project status).</li>
-                    </ul>
-
-                    <div class="tech-stack">
-                        <span class="tech-tag">Python</span>
-                        <span class="tech-tag">LLM (On-Premise)</span>
-                        <span class="tech-tag">Docker</span>
-                        <span class="tech-tag">OpenCV</span>
-                        <span class="tech-tag">PDF Generation</span>
-                    </div>
-                </article>
-                <!-- Experience 1: Tradrly -->
-                <article class="experience-card">
-                    <div class="exp-header">
-                        <div class="exp-title-group">
-                            <h3 class="exp-title">AI Engineer (Computer Vision, NLP, GenAI)</h3>
-                            <p class="exp-company">Tradrly (BridgSign Startup)</p>
-                        </div>
-                        <div class="exp-meta">
-                            <span class="exp-period">May 2025 – Feb 2026</span>
-                            <span class="exp-location">Tunisia</span>
-                        </div>
-                    </div>
-
-                    <ul class="exp-highlights">
-                        <li><strong>Developed startup project solution launched January 2026</strong> – Building
-                            end-to-end sign language translation system</li>
-                        <li>Built Flask API converting text/video/audio → Tunisian sign language animation (30 FPS
-                            real-time playback)</li>
-                        <li>Created 1000+ sign motion dataset: pose extraction, torso normalization, FK finger-rotation
-                            solving and facial blendshape integration</li>
-                        <li>Engineered LLM-based grammar engine (spaCy, Gemini API) for text→gloss transformations</li>
-                        <li>Smoothed motion sequences using Savitzky-Golay filtering + cubic-spline interpolation (73%
-                            jitter reduction)</li>
-                        <li>Mentoring 2 interns on dictionary expansion and pipeline extensions</li>
-                    </ul>
-
-                    <div class="tech-stack">
-                        <span class="tech-tag">Python</span>
-                        <span class="tech-tag">OpenCV</span>
-                        <span class="tech-tag">MediaPipe</span>
-                        <span class="tech-tag">Gemini LLM</span>
-                        <span class="tech-tag">Flask</span>
-                        <span class="tech-tag">Spacy</span>
-                        <span class="tech-tag">NLP</span>
-                        <span class="tech-tag">Mathematical vectors</span>
-                        <span class="tech-tag">MongoDB</span>
-                    </div>
-                </article>
-
-                <!-- Experience 2: dytab -->
-                <article class="experience-card">
-                    <div class="exp-header">
-                        <div class="exp-title-group">
-                            <h3 class="exp-title">Generative AI Developer</h3>
-                            <p class="exp-company">dytab GmbH (meddevo)</p>
-                        </div>
-                        <div class="exp-meta">
-                            <span class="exp-period">May 2024 – Nov 2024</span>
-                            <span class="exp-location">Germany (Remote)</span>
-                        </div>
-                    </div>
-
-                    <ul class="exp-highlights">
-                        <li><strong>60% reduction in documentation time, 50% accuracy improvement</strong> – AI copilot
-                            for regulatory compliance</li>
-                        <li>Implemented RAG system with GPT-4 and EU MDR knowledge bases for context-aware generation
-                        </li>
-                        <li>Designed streaming infrastructure using Server-Sent Events for real-time AI feedback</li>
-                        <li>Built AI workflow engine (Angular + NestJS + MongoDB) with customizable compliance templates
-                        </li>
-                        <li>Achieved 85% test coverage ensuring production reliability for MedTech documentation</li>
-                        <li>Optimized prompts improving response precision by 40%</li>
-                    </ul>
-
-                    <div class="tech-stack">
-                        <span class="tech-tag">OpenAI GPT-4</span>
-                        <span class="tech-tag">RAG</span>
-                        <span class="tech-tag">Angular</span>
-                        <span class="tech-tag">NestJS</span>
-                        <span class="tech-tag">MongoDB</span>
-                        <span class="tech-tag">TypeScript</span>
-                    </div>
-                </article>
-
-                <!-- Experience 3: OAK Visuals -->
-                <article class="experience-card">
-                    <div class="exp-header">
-                        <div class="exp-title-group">
-                            <h3 class="exp-title">Full-Stack Developer</h3>
-                            <p class="exp-company">OAK Visuals</p>
-                        </div>
-                        <div class="exp-meta">
-                            <span class="exp-period">Jul 2023 – Aug 2023</span>
-                            <span class="exp-location">Tunisia</span>
-                        </div>
-                    </div>
-
-                    <ul class="exp-highlights">
-                        <li>Designed unified AI interface improving developer productivity by 25%</li>
-                        <li>Built React.js frontend with Python Flask integration</li>
-                    </ul>
-
-                    <div class="tech-stack">
-                        <span class="tech-tag">React.js</span>
-                        <span class="tech-tag">Flask</span>
-                        <span class="tech-tag">Python</span>
-                    </div>
-                </article>
-            </div>
-        </div>
-    </section>
-
-    <!-- Education Section -->
-    <section id="education" class="section section-alt">
-        <div class="container">
-            <div class="section-header">
-                <h2>Education</h2>
-                <div class="section-divider"></div>
-            </div>
-
-            <div class="education-grid">
-                <article class="education-card">
-                    <div class="education-icon">
-                        <i class="bi bi-mortarboard"></i>
-                    </div>
-                    <div class="education-details">
-                        <h3>Computer Science Engineering Degree</h3>
-                        <p class="education-institution">National School of Computer Science (ENSI)</p>
-
-                        <p class="education-highlight">
-                            Top-ranked Tunisian engineering school; admitted via national competitive exam (top 5% of
-                            science graduates)
-                        </p>
-
-                        <div class="education-meta">
-                            <span><i class="bi bi-geo-alt"></i> Tunis, Tunisia</span>
-                            <span><i class="bi bi-calendar"></i> 09/2021 - 11/2024</span>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="education-card">
-                    <div class="education-icon">
-                        <i class="bi bi-mortarboard"></i>
-                    </div>
-                    <div class="education-details">
-                        <h3>Preparatory Cycle in Mathematics-Physics</h3>
-                        <p class="education-institution">Preparatory Institute for Engineering Studies (IPEIM)</p>
-                        <div class="education-meta">
-                            <span><i class="bi bi-geo-alt"></i> Monastir, Tunisia</span>
-                            <span><i class="bi bi-calendar"></i> 09/2019 - 06/2021</span>
-                        </div>
-                    </div>
-                </article>
-            </div>
-        </div>
-    </section>
-
-    <!-- Testimonials Section -->
-    <section class="section">
-        <div class="container">
-            <div class="section-header">
-                <h2>What People Say</h2>
-                <div class="section-divider"></div>
-            </div>
-
-            <div class="testimonials-wrapper">
-                <div class="testimonials-slider">
-                    <div class="testimonials-track" id="testimonialsTrack">
-
-
-                        <!-- Slide 2: Michael Kania / dytab (English) -->
-                        <article class="testimonial-card">
-                            <div class="testimonial-company-logo">
-                                <img src="images/logo med.png" alt="dytab GmbH" class="testimonial-logo-img"
-                                    onerror="this.style.display='none'">
-                                <span class="testimonial-logo-name">dytab GmbH</span>
-                            </div>
-                            <div class="testimonial-quote"><i class="bi bi-quote"></i></div>
-                            <blockquote class="testimonial-excerpt">
-                                Always extremely motivated, approaching difficult tasks with great enthusiasm. Extremely
-                                reliable — her working style characterized by very careful planning and a systematic
-                                approach.
-                            </blockquote>
-                            <button class="testimonial-read-more" onclick="openTestimonialModal(1)">
-                                <i class="bi bi-arrow-right-circle"></i> Read full reference
-                            </button>
-                            <div class="testimonial-footer">
-                                <div class="testimonial-author">
-                                    <strong>Michael Kania, CEO</strong>
-                                    <span>dytab GmbH (Germany) • November 2024</span>
-                                </div>
-                            </div>
-                            <p class="testimonial-note">Full reference letter available upon request</p>
-                        </article>
-
-                        <!-- Slide 3: Michael Kania / dytab (German original) -->
-                        <article class="testimonial-card">
-                            <div class="testimonial-company-logo">
-                                <img src="images/logo med.png" alt="dytab GmbH" class="testimonial-logo-img"
-                                    onerror="this.style.display='none'">
-                                <span class="testimonial-logo-name">dytab GmbH — Originalzeugnis</span>
-                            </div>
-                            <div class="testimonial-quote"><i class="bi bi-quote"></i></div>
-                            <blockquote class="testimonial-excerpt">
-                                Stets äußerst motivierte Mitarbeiterin. Schwierige Aufgaben ging sie mit großem Elan an
-                                und fand dabei immer sinnvolle und praktikable Lösungen.
-                            </blockquote>
-                            <button class="testimonial-read-more" onclick="openTestimonialModal(2)">
-                                <i class="bi bi-arrow-right-circle"></i> Vollständige Referenz lesen
-                            </button>
-                            <div class="testimonial-footer">
-                                <div class="testimonial-author">
-                                    <strong>Michael Kania, CEO</strong>
-                                    <span>dytab GmbH (Germany) • November 2024</span>
-                                </div>
-                            </div>
-                            <p class="testimonial-note">Vollständiges Referenzschreiben auf Anfrage</p>
-                        </article>
-                        <!-- Slide 1: Salah Sammari / Tradrly -->
-                        <article class="testimonial-card">
-                            <div class="testimonial-company-logo">
-                                <img src="images/tradrly.jpeg" alt="Tradrly" class="testimonial-logo-img"
-                                    onerror="this.style.display='none'">
-                                <span class="testimonial-logo-name">Tradrly</span>
-                            </div>
-                            <div class="testimonial-quote"><i class="bi bi-quote"></i></div>
-                            <blockquote class="testimonial-excerpt">
-                                Strong technical skills, professionalism, and a high level of commitment. Her capacity
-                                to quickly understand complex concepts and transform them into practical solutions has
-                                been highly valuable.
-                            </blockquote>
-                            <button class="testimonial-read-more" onclick="openTestimonialModal(0)">
-                                <i class="bi bi-arrow-right-circle"></i> Read full reference
-                            </button>
-                            <div class="testimonial-footer">
-                                <div class="testimonial-author">
-                                    <strong>Salah Sammari, CEO</strong>
-                                    <span>Tradrly (Tunisia) • February 2026</span>
-                                </div>
-                            </div>
-                            <p class="testimonial-note">Full reference letter available upon request</p>
-                        </article>
-
-                    </div>
-                </div>
-
-                <!-- Navigation -->
-                <div class="testimonials-nav">
-                    <button class="testimonials-btn" onclick="moveSlider(-1)" aria-label="Previous">
-                        <i class="bi bi-chevron-left"></i>
-                    </button>
-                    <div class="testimonials-dots" id="testimonialDots">
-                        <button class="t-dot active" onclick="goToSlide(0)"></button>
-                        <button class="t-dot" onclick="goToSlide(1)"></button>
-                        <button class="t-dot" onclick="goToSlide(2)"></button>
-                    </div>
-                    <button class="testimonials-btn" onclick="moveSlider(1)" aria-label="Next">
-                        <i class="bi bi-chevron-right"></i>
-                    </button>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Testimonial Read More Modal -->
-    <div id="tmOverlay" class="tm-overlay" onclick="if(event.target===this)closeTMModal()">
-        <div class="tm-modal">
-            <div class="tm-header">
-                <div class="tm-header-info">
-                    <strong id="tmAuthor"></strong>
-                    <span id="tmCompany"></span>
-                </div>
-                <button class="tm-close" onclick="closeTMModal()"><i class="bi bi-x-lg"></i></button>
-            </div>
-            <div class="tm-body">
-                <p id="tmFullText"></p>
-            </div>
-        </div>
-    </div>
-
-    <!-- Projects Section -->
-    <section id="projects" class="section section-alt">
-        <div class="container">
-            <div class="section-header">
-                <h2>Featured Projects</h2>
-                <div class="section-divider"></div>
-            </div>
-
-            <div class="projects-grid">
-                <article class="project-card">
-                    <div class="project-header">
-                        <h3>Beem View — Secure LLM</h3>
-                        <span class="badge badge-production">In Progress</span>
-                    </div>
-
-                    <p class="project-description">
-                        Beem View, a Docker-based on-premise
-                        LLM for secure project data management with automated stakeholder PDF reporting
-                    </p>
-
-                    <div class="project-impact">
-                        <i class="bi bi-graph-up"></i>
-                        Secure on-premise deployment • Real-time alerting • Multi-level analytics
-                    </div>
-
-                    <div class="tech-stack">
-                        <span class="tech-tag">Python</span>
-                        <span class="tech-tag">Docker</span>
-                        <span class="tech-tag">LLM (On-Premise)</span>
-                        <span class="tech-tag">PDF Generation</span>
-                    </div>
-
-                    <div class="project-links">
-                        <a href="#contact" class="btn btn-primary">
-                            <i class="bi bi-envelope"></i>
-                            Request Details
+    <main id="main">
+        <!-- ========== Hero ========== -->
+        <section class="hero" id="top" aria-labelledby="heroTitle">
+            <div class="container hero-grid">
+                <div>
+                    <p class="eyebrow mono"><span class="status-dot" aria-hidden="true"></span>Open to relocation · EU and UAE</p>
+                    <h1 id="heroTitle">Mariem Aissa <span class="hero-role">AI Engineer</span></h1>
+                    <p class="hero-line">I build AI products people use, from the prompt to the interface, and test
+                        them before they ship.</p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="#" data-cv download hidden>
+                            <svg aria-hidden="true"><use href="#i-down" /></svg>Download CV
                         </a>
+                        <a class="btn btn-primary" href="#work">View work
+                            <svg aria-hidden="true"><use href="#i-arrow" /></svg></a>
+                        <a class="btn btn-ghost" href="#contact">Contact</a>
                     </div>
-                </article>
-                <!-- Project 1: BridgSign -->
-                <article class="project-card">
-                    <div class="project-header">
-                        <h3>BridgSign - Sign Language AI</h3>
-                        <span class="badge badge-startup">Startup</span>
-                    </div>
-
-                    <p class="project-description">
-                        End-to-end sign language translation system converting video/text/audio into animated sign
-                        language avatars with facial expressions. Supporting Tunisian & French Sign Language.
+                    <p class="hero-meta mono">
+                        <span>Arabic · French · English</span><strong>Visa sponsorship required, done before in Germany</strong>
                     </p>
+                </div>
 
-                    <div class="project-impact">
-                        <i class="bi bi-graph-up"></i>
-                        1000+ sign dataset • 30 FPS real-time
-                    </div>
-
-                    <div class="tech-stack">
-                        <span class="tech-tag">Python</span>
-                        <span class="tech-tag">OpenCV</span>
-                        <span class="tech-tag">MediaPipe</span>
-                        <span class="tech-tag">Gemini LLM</span>
-                        <span class="tech-tag">Flask API</span>
-                    </div>
-
-                    <div class="project-links">
-                        <a href="#contact" class="btn btn-primary">
-                            <i class="bi bi-envelope"></i>
-                            Request Reference letter
-                        </a>
-
-                        <button onclick="openBridgSignModal()" class="btn btn-demo">
-                            <i class="bi bi-play-circle-fill"></i>
-                            View Demos
+                <section class="showcase" id="showcase" aria-roledescription="carousel" aria-label="My work at a glance">
+                    <div class="showcase-head">
+                        <span class="mono">My work at a glance</span>
+                        <button type="button" class="showcase-pause" id="showcasePause" aria-label="Pause the slideshow" hidden>
+                            <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
                         </button>
-                        <a href="Bridgsign.html" target="_blank" rel="noopener" class="btn btn-outline">
-                            <i class="bi bi-file-text"></i>
-                            Documentation
-                        </a>
                     </div>
-                </article>
-
-                <!-- Project 2: meddevo -->
-                <article class="project-card">
-                    <div class="project-header">
-                        <h3>meddevo AI Copilot</h3>
-                        <span class="badge badge-production">Production</span>
-                    </div>
-
-                    <p class="project-description">
-                        AI-powered regulatory compliance copilot for medical device documentation. RAG system with GPT-4
-                        and EU MDR knowledge bases.
-                    </p>
-
-                    <div class="project-impact">
-                        <i class="bi bi-graph-up"></i>
-                        60% time reduction • 50% accuracy boost • 85% code coverage
-                    </div>
-
-                    <div class="tech-stack">
-                        <span class="tech-tag">GPT-4</span>
-                        <span class="tech-tag">RAG</span>
-                        <span class="tech-tag">Angular</span>
-                        <span class="tech-tag">NestJS</span>
-                        <span class="tech-tag">MongoDB</span>
-                    </div>
-
-                    <div class="project-links">
-                        <a href="#contact" class="btn btn-primary">
-                            <i class="bi bi-envelope"></i>
-                            Request Reference letter
-                        </a>
-                    </div>
-                </article>
-
-                <!-- Project 3: MindSync -->
-                <article class="project-card">
-                    <div class="project-header">
-                        <h3>MindSync AI Chatbot</h3>
-                        <span class="badge badge-live">Live</span>
-                    </div>
-
-                    <p class="project-description">
-                        Mental health AI chatbot with crisis detection, emotion tracking (6 emotions), and tri-lingual
-                        support (English, French, Arabic).
-                    </p>
-
-                    <div class="project-impact">
-                        <i class="bi bi-graph-up"></i>
-                        Production on Streamlit Cloud • Persistent memory
-                    </div>
-
-                    <div class="tech-stack">
-                        <span class="tech-tag">Llama 3.1</span>
-                        <span class="tech-tag">DistilBERT</span>
-                        <span class="tech-tag">Streamlit</span>
-                        <span class="tech-tag">NLP</span>
-                    </div>
-
-                    <div class="project-links">
-                        <a href="https://github.com/myraissa/MindSync-AI" target="_blank" rel="noopener"
-                            class="btn btn-primary">
-                            <i class="bi bi-github"></i>
-                            GitHub
-                        </a>
-                        <a href="https://mindsync-ai-akywxsuhxjkwb6onu4c6ts.streamlit.app/" target="_blank"
-                            rel="noopener" class="btn btn-outline">
-                            <i class="bi bi-play-circle"></i>
-                            Live Demo
-                        </a>
-                    </div>
-                </article>
+                    <div class="showcase-slides" id="showcaseSlides" aria-live="off"></div>
+                    <div class="showcase-tabs" role="tablist" aria-label="Choose a project" id="showcaseTabs"></div>
+                </section>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="section">
-        <div class="container">
-            <div class="section-header">
-                <h2>Skills & Technologies</h2>
-                <div class="section-divider"></div>
+        <!-- ========== Proof bar ========== -->
+        <section class="proof" aria-label="Highlights">
+            <div class="container">
+                <ul>
+                    <li><strong>20+</strong><span>AI features in Atelier 360, the live fashion SaaS I built on my own</span></li>
+                    <li><strong>8 countries</strong><span>colleagues and partners in Saudi Arabia, Germany, Tunisia, Morocco, Egypt, Oman, India and the UAE</span></li>
+                    <li><strong>1st</strong><span>AI product of a German MedTech software company; I owned its AI side</span></li>
+                    <li><strong>Top grade</strong><span>German work reference (Arbeitszeugnis)</span></li>
+                </ul>
             </div>
+        </section>
 
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <div class="skill-icon">
-                        <i class="bi bi-robot"></i>
-                    </div>
-                    <h3>AI & Machine Learning</h3>
-                    <ul class="skill-list">
-                        <li>RAG systems</li>
-                        <li>LLMs: GPT-4, Gemini, Llama 3.1</li>
-                        <li>NLP pipelines with spaCy (English &amp; French)</li>
-                        <li>Prompt engineering</li>
-                        <li>Fine-tuning &amp; agent workflows</li>
-                        <li>Vector search: FAISS, embeddings</li>
-                    </ul>
+        <!-- ========== Selected work ========== -->
+        <section class="section" id="work" aria-labelledby="workTitle">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-num mono">01 / Selected work</span>
+                    <h2 id="workTitle">Products I built and shipped</h2>
+                    <p>Four case studies, each on its own page. Company work is described at the level of skills and
+                        outcomes.</p>
                 </div>
-
-                <div class="skill-category">
-                    <div class="skill-icon">
-                        <i class="bi bi-camera-video"></i>
-                    </div>
-                    <h3>Computer Vision</h3>
-                    <ul class="skill-list">
-                        <li>Pose estimation (MediaPipe)</li>
-                        <li>OpenCV video processing pipelines</li>
-                        <li>Motion capture pipeline for 1000+ expert-recorded sign units</li>
-                        <li>Torso normalization &amp; forward-kinematics finger rotations</li>
-                        <li>Facial blendshapes &amp; seamless avatar lip-sync</li>
-                        <li>Savitzky-Golay smoothing &amp; cubic-spline interpolation</li>
-                    </ul>
-                </div>
-
-                <div class="skill-category">
-                    <div class="skill-icon">
-                        <i class="bi bi-code-slash"></i>
-                    </div>
-                    <h3>Development</h3>
-                    <ul class="skill-list">
-                        <li>Python, JavaScript, TypeScript</li>
-                        <li>React.js, Angular, NestJS</li>
-                        <li>Flask, FastAPI, Streamlit</li>
-                        <li>MongoDB, MySQL</li>
-                        <li>Docker, Git, GitHub Actions &amp; CI/CD</li>
-                        <li>Agile / Scrum, clean coding &amp; technical documentation</li>
-                    </ul>
-                </div>
-
-                <div class="skill-category">
-                    <div class="skill-icon">
-                        <i class="bi bi-translate"></i>
-                    </div>
-                    <h3>Languages</h3>
-                    <ul class="skill-list">
-                        <li>English (C1 - Advanced)</li>
-                        <li>French (C1 - Advanced)</li>
-                        <li>Arabic (Native)</li>
-                    </ul>
-                </div>
+                <div class="work-grid" id="workGrid"></div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="section section-alt">
-        <div class="container">
-            <div class="section-header">
-                <h2>Let's Connect</h2>
-                <div class="section-divider"></div>
-                <p class="section-subtitle">Available for remote/hybrid roles</p>
-            </div>
-
-            <div class="contact-grid">
-                <a href="mailto:mariem.aissa@ensi-uma.tn" class="contact-card">
-                    <div class="contact-icon">
-                        <i class="bi bi-envelope"></i>
-                    </div>
-                    <div class="contact-details">
-                        <span class="contact-label">Email</span>
-                        <span class="contact-value">mariem.aissa@ensi-uma.tn</span>
-                    </div>
-                </a>
-
-                <a href="tel:+21650828084" class="contact-card">
-                    <div class="contact-icon">
-                        <i class="bi bi-telephone"></i>
-                    </div>
-                    <div class="contact-details">
-                        <span class="contact-label">Phone</span>
-                        <span class="contact-value">+216 50 828 084</span>
-                    </div>
-                </a>
-
-                <a href="https://linkedin.com/in/mariem-aissa-b16244222" target="_blank" rel="noopener"
-                    class="contact-card">
-                    <div class="contact-icon">
-                        <i class="bi bi-linkedin"></i>
-                    </div>
-                    <div class="contact-details">
-                        <span class="contact-label">LinkedIn</span>
-                        <span class="contact-value">mariem-aissa</span>
-                    </div>
-                </a>
-
-                <a href="https://github.com/myraissa" target="_blank" rel="noopener" class="contact-card">
-                    <div class="contact-icon">
-                        <i class="bi bi-github"></i>
-                    </div>
-                    <div class="contact-details">
-                        <span class="contact-label">GitHub</span>
-                        <span class="contact-value">myraissa</span>
-                    </div>
-                </a>
-            </div>
-
-            <div class="contact-cta">
-                <a href="mailto:mariem.aissa@ensi-uma.tn" class="btn btn-large btn-primary">
-                    <i class="bi bi-envelope"></i>
-                    Get In Touch
-                </a>
-            </div>
-        </div>
-    </section>
-
-
-    <!-- ===== BRIDGSIGN DEMO MODAL ===== -->
-    <div id="bridgSignModal" class="bs-modal-overlay" onclick="handleBSOverlayClick(event)">
-        <div class="bs-modal">
-            <div class="bs-modal-header">
-                <div class="bs-modal-title">
-                    <div class="bs-logo-badge">
-                        <i class="bi bi-hand-index-thumb"></i>
-                    </div>
-                    <div>
-                        <h2>BridgSign — Live Demos</h2>
-                        <p>Sign language AI system in action</p>
-                    </div>
+        <!-- ========== Experience ========== -->
+        <section class="section" id="experience" aria-labelledby="expTitle">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-num mono">02 / Experience</span>
+                    <h2 id="expTitle">Where I've worked</h2>
                 </div>
-                <button class="bs-close" onclick="closeBridgSignModal()" aria-label="Close">
-                    <i class="bi bi-x-lg"></i>
-                </button>
+                <ol class="timeline" id="timeline"></ol>
+                <h3 class="sub-head">Education</h3>
+                <ol class="timeline" id="education"></ol>
             </div>
-            <div class="bs-tabs">
-                <button class="bs-tab active" onclick="switchBSTab('presentation', this)">
-                    <i class="bi bi-tv"></i>
-                    <span>Web Presentation</span>
-                </button>
-                <button class="bs-tab" onclick="switchBSTab('customize', this)">
-                    <i class="bi bi-sliders"></i>
-                    <span>Sign Customization</span>
-                </button>
-                <button class="bs-tab" onclick="switchBSTab('text2sign', this)">
-                    <i class="bi bi-fonts"></i>
-                    <span>Text → Sign</span>
-                </button>
-                <button class="bs-tab" onclick="switchBSTab('video2sign', this)">
-                    <i class="bi bi-camera-video"></i>
-                    <span>Video → Sign</span>
-                </button>
+        </section>
+
+        <!-- ========== References ========== -->
+        <section class="section" id="references" aria-labelledby="refsTitle">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-num mono">03 / What people say</span>
+                    <h2 id="refsTitle">From my reference letters</h2>
+                    <p>Early in my career, my managers have trusted me to lead key projects. Here is how they describe my
+                        work, quoted from their signed reference letters (available on request).</p>
+                </div>
+                <div class="refs" id="refs"></div>
             </div>
-            <div class="bs-modal-body">
-                <div class="bs-panel active" id="bs-panel-presentation">
-                    <div class="bs-panel-intro">
-                        <h3>Web Platform Presentation</h3>
-                        <p>A walkthrough of the BridgSign platform, avatar experience, and sign translation flow.</p>
-                    </div>
-                    <div class="bs-video-wrapper">
-                        <video controls preload="metadata" class="bs-video" muted>
-                            <source src="videos/first pres.mp4" type="video/mp4">
-                            Your browser does not support the video tag.
-                        </video>
-                    </div>
-                </div>
+        </section>
 
-                <div class="bs-panel" id="bs-panel-customize">
-                    <div class="bs-panel-intro">
-                        <h3>Custom Sign Animations</h3>
-                        <p>Individual signs from the motion database with torso normalization, finger rotations, and
-                            facial blendshapes.</p>
-                    </div>
-                    <div class="bs-video-wrapper">
-                        <video controls preload="metadata" class="bs-video" muted>
-                            <source src="videos/customized.mp4" type="video/mp4">
-                            Your browser does not support the video tag.
-                        </video>
-                    </div>
+        <!-- ========== Skills ========== -->
+        <section class="section" id="skills" aria-labelledby="skillsTitle">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-num mono">04 / Skills</span>
+                    <h2 id="skillsTitle">What I work with</h2>
                 </div>
-
-                <div class="bs-panel" id="bs-panel-text2sign">
-                    <div class="bs-panel-intro">
-                        <h3>Text to Sign Language</h3>
-                        <p>Input text is transformed into fluent sign animation through your NLP and motion pipeline.
-                        </p>
+                <div class="skills reveal">
+                    <div class="skill">
+                        <h3><span class="mono">01</span>LLMs and agents</h3>
+                        <ul>
+                            <li>RAG, OpenAI API and Assistants</li>
+                            <li>GPT-4, Gemini, Llama 3.1</li>
+                            <li>Prompt engineering, structured outputs</li>
+                            <li>Streaming with Server-Sent Events</li>
+                            <li>On-premise LLMs</li>
+                        </ul>
                     </div>
-                    <div class="bs-video-wrapper">
-                        <video controls preload="metadata" class="bs-video" muted>
-                            <source src="videos/text to sign.mp4" type="video/mp4">
-                            Your browser does not support the video tag.
-                        </video>
+                    <div class="skill">
+                        <h3><span class="mono">02</span>Generative AI</h3>
+                        <ul>
+                            <li>Image generation and editing</li>
+                            <li>Virtual try-on, style transfer</li>
+                            <li>Sketch and tech-pack generation</li>
+                            <li>Usage-based AI billing</li>
+                        </ul>
                     </div>
-                </div>
-
-                <div class="bs-panel" id="bs-panel-video2sign">
-                    <div class="bs-panel-intro">
-                        <h3>Video / Audio to Sign Language</h3>
-                        <p>Speech is extracted, transcribed, normalized, converted to gloss, and rendered as sign
-                            animation.</p>
+                    <div class="skill">
+                        <h3><span class="mono">03</span>Computer vision</h3>
+                        <ul>
+                            <li>MediaPipe pose and hand tracking</li>
+                            <li>OpenCV video pipelines</li>
+                            <li>Skeleton normalisation, rotation maths</li>
+                            <li>Savitzky–Golay and spline smoothing</li>
+                            <li>Facial blendshapes</li>
+                        </ul>
                     </div>
-                    <div class="bs-video-wrapper">
-                        <video controls preload="metadata" class="bs-video" muted>
-                            <source src="videos/video to sign.mp4" type="video/mp4">
-                            Your browser does not support the video tag.
-                        </video>
+                    <div class="skill">
+                        <h3><span class="mono">04</span>Full-stack</h3>
+                        <ul>
+                            <li>TypeScript, JavaScript, Python</li>
+                            <li>React, Angular, NestJS</li>
+                            <li>Flask, FastAPI, Streamlit</li>
+                            <li>MongoDB, MySQL</li>
+                        </ul>
+                    </div>
+                    <div class="skill">
+                        <h3><span class="mono">05</span>Testing and infra</h3>
+                        <ul>
+                            <li>End-to-end and regression testing</li>
+                            <li>Vitest, Pytest</li>
+                            <li>Docker, Git, GitHub Actions</li>
+                            <li>Secured AI endpoints</li>
+                        </ul>
+                    </div>
+                    <div class="skill">
+                        <h3><span class="mono">06</span>Leadership and languages</h3>
+                        <ul>
+                            <li>Meetings with partners around the world</li>
+                            <li>Turning company and partner needs into work for engineering teams</li>
+                            <li>Agile and Scrum</li>
+                            <li>Arabic (native), English (C1)</li>
+                            <li>French (C1), Spanish (A2)</li>
+                        </ul>
                     </div>
                 </div>
             </div>
-        </div>
-    </div>
+        </section>
 
+        <!-- ========== Contact ========== -->
+        <section class="section" id="contact" aria-labelledby="contactTitle">
+            <div class="container contact">
+                <div class="reveal">
+                    <span class="section-num mono">05 / Contact</span>
+                    <h2 id="contactTitle">Let's talk.</h2>
+                    <p class="contact-lede">Open to roles in Europe and the UAE, with relocation. Visa sponsorship
+                        required: I've done it before, for my role in Germany, so I know the paperwork.</p>
+                </div>
+                <ul class="contact-links reveal">
+                    <li data-email-wrap><a href="#" data-email><span>Email</span><span class="mono"
+                                data-email-text></span></a></li>
+                    <li><a href="https://linkedin.com/in/mariem-aissa-b16244222" rel="noopener"
+                            target="_blank"><span>LinkedIn</span><span class="mono">mariem-aissa</span></a></li>
+                    <li><a href="https://github.com/myraissa" rel="noopener" target="_blank"><span>GitHub</span><span
+                                class="mono">myraissa</span></a></li>
+                    <li data-cv-wrap hidden><a href="#" data-cv download><span>CV</span><span
+                                class="mono">PDF</span></a></li>
+                </ul>
+            </div>
+        </section>
+    </main>
 
-    <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p>© 2026 Mariem Aissa • AI Engineer</p>
-            <p class="footer-tagline">Built with ❤️ in Tunisia</p>
+            <p>© <span data-year>2026</span> Mariem Aissa · AI Engineer</p>
+            <p>Plain HTML, CSS and JavaScript. No trackers.</p>
         </div>
     </footer>
 
-    <script src="js/main.js"></script>
+    <!-- Reference letter dialog -->
+    <div class="dialog-overlay" id="refDialog">
+        <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="refDialogTitle">
+            <div class="dialog-head">
+                <div>
+                    <h2 id="refDialogTitle"></h2>
+                    <p id="refDialogMeta"></p>
+                </div>
+                <button type="button" class="icon-btn" data-close-dialog aria-label="Close">
+                    <svg aria-hidden="true"><use href="#i-x" /></svg>
+                </button>
+            </div>
+            <div class="dialog-body" id="refDialogBody"></div>
+        </div>
+    </div>
+
+    <script src="js/site.js" defer></script>
+    <script src="js/previews.js" defer></script>
+    <script src="js/home.js" defer></script>
 </body>
 
 </html>

@@ -1,0 +1,139 @@
+{
+  "_note": "Edit text here; js/home.js renders it. A bullet with \"pending\" is NOT shown on the site until you delete the \"pending\" field (used for numbers you have not confirmed yet).",
+  "jobs": [
+    {
+      "role": "AI Engineer and AI Portfolio Advisor",
+      "company": "Dal Digital, part of Dal Arabia",
+      "dates": "Mar 2026 – present",
+      "location": "Saudi Arabia, remote",
+      "bullets": [
+        {
+          "text": "Atelier 360: built and run a live fashion SaaS on my own, from design to delivery, including its AI layer with multi-model routing, RAG, fine-tuning and credit-based billing."
+        },
+        {
+          "text": "Beem View: architected the AI in our company's management application: task creation, email summaries and daily briefs, running on-premise."
+        },
+        {
+          "text": "AI Portfolio Advisor: review the group's other projects, such as a clothing sales project and a horse-care AI platform, and design where AI fits in."
+        },
+        {
+          "text": "Work with colleagues and partners in Morocco, Egypt, Saudi Arabia, Oman, India and the UAE, including Dataminder (integration designed, not built yet); presented Atelier 360 at an AI event in Dubai."
+        }
+      ],
+      "stack": [
+        "TypeScript",
+        "React",
+        "Multimodal AI models",
+        "Web scraping",
+        "Docker",
+        "Vitest"
+      ]
+    },
+    {
+      "role": "AI Engineer, Computer Vision and NLP",
+      "company": "Tradrly",
+      "dates": "May 2025 – Feb 2026",
+      "location": "Tunisia, on-site",
+      "bullets": [
+        {
+          "text": "Built the NLP layer: speech-to-text, then cleaning the text and turning it into sign glosses, from Tunisian Arabic, Arabic, French and English."
+        },
+        {
+          "text": "Built the motion pipeline from 1000+ expert-recorded videos: pose extraction, skeleton normalisation and my own maths for finger rotations."
+        },
+        {
+          "text": "Jitter reduced by 73%.",
+          "pending": "TODO(Mariem): confirm 73% jitter reduction, then delete this field"
+        },
+        {
+          "text": "Joined glosses into smooth signed sentences at 30 FPS, worked with a 3D developer on the avatar and mentored 2 interns."
+        }
+      ],
+      "stack": [
+        "Python",
+        "MediaPipe",
+        "OpenCV",
+        "spaCy",
+        "Gemini",
+        "Flask"
+      ]
+    },
+    {
+      "role": "Generative AI Developer Intern",
+      "company": "meddevo / dytab GmbH",
+      "dates": "May 2024 – Nov 2024",
+      "location": "Berlin, Germany (remote)",
+      "bullets": [
+        {
+          "text": "Owned the AI side of the company's first AI product as an intern: a copilot that drafts EU MDR regulatory documents."
+        },
+        {
+          "text": "RAG with GPT-4 and OpenAI Assistants, answers streamed with Server-Sent Events, 85% test coverage; drafts reviewed and approved by a regulatory affairs expert."
+        },
+        {
+          "text": "60% less documentation time and 50% better accuracy.",
+          "pending": "TODO(Mariem): confirm 60% and 50%, then delete this field"
+        },
+        {
+          "text": "Prompt work that made answers 40% more precise.",
+          "pending": "TODO(Mariem): confirm 40%, then delete this field"
+        },
+        {
+          "text": "Worked in an Agile team using Scrum; lived in Berlin on a German work visa, arranged with the company's support."
+        }
+      ],
+      "stack": [
+        "GPT-4",
+        "RAG",
+        "TypeScript",
+        "Angular",
+        "NestJS",
+        "MongoDB",
+        "Agile / Scrum"
+      ]
+    },
+    {
+      "role": "Full-Stack Developer Intern",
+      "company": "OAK Visuals",
+      "dates": "Jul 2023 – Aug 2023",
+      "location": "Tunisia, remote",
+      "bullets": [
+        {
+          "text": "Built a unified AI interface with a React front end and a Python Flask back end."
+        },
+        {
+          "text": "Developer productivity up 25%.",
+          "pending": "TODO(Mariem): confirm 25%, then delete this field"
+        }
+      ],
+      "stack": [
+        "React",
+        "Flask",
+        "Python"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Computer Science Engineering Degree",
+      "school": "National School of Computer Science (ENSI)",
+      "dates": "2021 – 2024",
+      "location": "Tunis, Tunisia",
+      "note": "One of Tunisia's highest-ranked engineering schools; admitted through the national competitive exam.",
+      "pendingNote": "TODO(Mariem): confirm 'top 5% of science graduates' and move it into note"
+    },
+    {
+      "degree": "Preparatory Cycle in Mathematics and Physics",
+      "school": "Preparatory Institute for Engineering Studies (IPEIM)",
+      "dates": "2019 – 2021",
+      "location": "Monastir, Tunisia"
+    },
+    {
+      "degree": "Mathematics Baccalaureate, with highest honours",
+      "school": "High school in Sayada, mathematics section",
+      "dates": "2019",
+      "location": "Sayada, Monastir, Tunisia",
+      "note": "Ranked 1st in the mathematics section of my high school."
+    }
+  ]
+}
